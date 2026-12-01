@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:38:56.706063-06:00",
+  "updated_at": "2026-11-30T20:29:54.486921-06:00",
   "events": [
     {
       "source": "tianguis-cdmx",
@@ -12,20 +12,6 @@
       "url": "https://www.tianguis.net/cartelera/35315",
       "category": "Community event",
       "description": "El taller está dedicado a aprender técnicas básicas del dibujo y la acuarela teniendo como referencia el entorno del Parque de la Juventud, las y los participantes aprenderán a capturar las texturas, formas y colores en papel.",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "35393",
-      "title": "Clases de música para principiantes",
-      "start": "2026-11-30T10:00:00-06:00",
-      "end": "2026-11-30T12:00:00-06:00",
-      "venue": "Talleres Tonatiuh",
-      "address": "Calle 10  , Tolteca, Álvaro Obregón, C.P. 01150, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/35393",
-      "category": "Cursos y Talleres",
-      "description": "Clases de música tonal enfocada en la aplicación a instrumento (guitarra, piano, melódica y flauta dulce) a través de clases serializadas y personalizadas. El temario incluye la formación en teoría musical, así como de ejercicios y técnica para cada instrumento.",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -68,34 +54,6 @@
       "url": "https://www.tianguis.net/cartelera/35396",
       "category": "Cursos y Talleres",
       "description": "En este taller las y los participantes aprenderán fundamentos básicos del tejido y recibirán acompañamiento para la creación de proyectos propios.",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "38181",
-      "title": "Clase de pintura y dibujo",
-      "start": "2026-11-30T10:00:00-06:00",
-      "end": "2026-11-30T12:00:00-06:00",
-      "venue": "Talleres Tonatiuh",
-      "address": "Calle 10  , Tolteca, Álvaro Obregón, C.P. 01150, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/38181",
-      "category": "Cursos y Talleres",
-      "description": "En este curso aprenderas: Ejercicios de pulso Ejercicios de Luz y sombra Ejercicios de dibujando con el lado derecho del cerebro. Ejercicios de teoría de color Dibujo libre con ejercicios de teoría del color y complementarios Ejercicios de intensidad y valores Dibujo libre con ejercicios de intensidad y valores Ejercicios de Composición a partir del libro sintaxis de la imagen de Donis. A. Dondis Realización de proyecto personal&nbsp; &nbsp;Taller Gratuito con materiales incluidos&nbsp;",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "38247",
-      "title": "Clases de modelado de barro",
-      "start": "2026-11-30T11:00:00-06:00",
-      "end": "2026-11-30T13:00:00-06:00",
-      "venue": "Talleres Tonatiuh",
-      "address": "Calle 10  , Tolteca, Álvaro Obregón, C.P. 01150, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/38247",
-      "category": "Cursos y Talleres",
-      "description": "técnicas básicas de construcción manual con arcilla.",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -222,6 +180,20 @@
       "url": "https://www.tianguis.net/cartelera/40505",
       "category": "Cursos y Talleres",
       "description": "Utopía Centli Topilejo Niñas y niños a partir de 6 años | Martes 16 a 18 horas | Sábado 14 a 16 horas Usaremos el teatro para aprender a contar nuestras historias. CarteleraCdMx CarteleraComunitaria",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
+      "source_id": "40509",
+      "title": "Taller: Teatro para todos (A partir de 16 años)",
+      "start": "2026-12-05T11:00:00-06:00",
+      "end": "2026-12-05T13:00:00-06:00",
+      "venue": "Utopía Centli Topilejo",
+      "address": "Gaviota 72 , San Miguel Topilejo, Tlalpan, C.P. 14500, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/40509",
+      "category": "Cursos y Talleres",
+      "description": "Utopía Centli Topilejo Jóvenes a partir de 16 años | Sábado 11 a 13 horas | Domingo 16 a 18 horas Usaremos el teatro para aprender a contar nuestras historias. CarteleraCdMx CarteleraComunitaria",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -367,20 +339,6 @@
     },
     {
       "source": "tianguis-cdmx",
-      "source_id": "40884",
-      "title": "Taller de intervención de prendas.",
-      "start": "2026-11-30T10:00:00-06:00",
-      "end": "2026-11-30T12:00:00-06:00",
-      "venue": "Centro de desarrollo comunitario “El jaguey”",
-      "address": "Cerrada Santo Tomás  , El Jagüey, Azcapotzalco, C.P. 02519, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/40884",
-      "category": "Community event",
-      "description": "Aprende técnicas de costura e intervención textil, crea una narrativa visual y dale una segunda vida a tu ropa.&nbsp;",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
       "source_id": "40890",
       "title": "Clases de danza recreativa",
       "start": "2026-12-02T16:00:00-06:00",
@@ -465,6 +423,20 @@
     },
     {
       "source": "tianguis-cdmx",
+      "source_id": "40945",
+      "title": "Lo que recuerda un Banco: 35 años del Archivo Histórico de Banamex",
+      "start": "2026-12-02T10:00:00-06:00",
+      "end": "2026-12-02T12:00:00-06:00",
+      "venue": "Museo Foro Valparaíso",
+      "address": "Venustiano Carranza 60 , Centro (Área 1), Cuauhtémoc, C.P. 06000, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/40945",
+      "category": "Museos y Exposiciones",
+      "description": "\"Una muestra que reconoce más de tres décadas de trabajo dedicadas a la preservación, organización y difusión de la memoria documental del país. Actualmente, el Archivo Histórico Banamex resguarda más de 120 mil unidades documentales, así como colecciones numismáticas, fotográficas, audiovisuales, bibliográficas y museográficas que permiten conocer la evolución de la actividad económica, empresarial y social de México durante más de dos siglos. Como parte de esta conmemoración, la exposición reú",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
       "source_id": "40946",
       "title": "Historias de mi barrio",
       "start": "2026-11-30T16:00:00-06:00",
@@ -516,20 +488,6 @@
       "url": "https://www.tianguis.net/cartelera/41601",
       "category": "Museos y Exposiciones",
       "description": "En el marco de la exposición Universidad de México: 475+ años de concebir futuros, el Taller de Futuros del Colegio de San Ildefonso y 17, Instituto de Estudios Críticos te invitan a los Miércoles de Futuros, un ciclo de conversaciones para preguntarnos colectivamente ¿Dónde estamos?, ¿hacia dónde vamos? y ¿hacia dónde queremos ir? Miércoles 21, 28 de octubre, 4, 11, 18, 25 de noviembre, 2 y 9 de diciembre 13 a 15 y 16 a 18 h Previa inscripción e informes:&nbsp; futuros@sanildefonso.org.mx Se da",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "41815",
-      "title": "la sombra y el agua",
-      "start": "2026-11-30T09:00:00-06:00",
-      "end": "2026-11-30T11:00:00-06:00",
-      "venue": "Casa Jaime Sabines",
-      "address": "Av. Revolución 1747 , San Ángel, Álvaro Obregón, C.P. 01000, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/41815",
-      "category": "Community event",
-      "description": "La exposición \"Es la sombra del agua\" es un homenaje colectivo por el centenario del natalicio del poeta Jaime Sabines y los 30 años de la Casa Jaime Sabines en San Ángel Una muestra colectiva que reúne pintura, escultura y fotografía de 85 artistas y creadores mexicanos (con curaduría de Luis Ignacio Sáinz y Pilar Jiménez Trejo).",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -614,20 +572,6 @@
       "url": "https://www.tianguis.net/cartelera/42009",
       "category": "Cursos y Talleres",
       "description": "Miércoles 11, 18, 25 de noviembre y 2 de diciembre, 2026 | Centro Cultural Xavier Villaurrutia | 16 horas Se realizará un laboratorio presencial de arte e historia LGBTQ+ de méxico en un espacio libre y seguro donde se abordarán los siguientes temas:1.Tecnofascismo y resistencias contemporáneas. 2025-2010 Sobrevivir el odio. Movimientos de liberación y representaciones LGBT+, 2010-1978 2.Habitar la noche. El refugio del cabaret ante el estado nacional, 1978-1930 Encarnar lo criminal. Cárcel y ps",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "42157",
-      "title": "Festival Navidad artesanal en Tlalpan",
-      "start": "2026-11-30T11:00:00-06:00",
-      "end": "2026-11-30T13:00:00-06:00",
-      "venue": "Plaza del Bolero",
-      "address": "Calle Ignacio Allende  , Tlalpan, Tlalpan, C.P. 14000, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/42157",
-      "category": "Festivales y Ferias",
-      "description": "Explora la riqueza cultural de diferentes regiones de México a través de verdaderas obras artesanales. Desde cerámica y textiles exquisitos, hasta joyería única y productos tradicionales que reflejan nuestra identidad. Cada pieza está elaborada con la dedicación y esmero de talentosas artesanas y artesanos mexicanos.",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -1473,6 +1417,20 @@
     },
     {
       "source": "cultura-unam",
+      "source_id": "movimieno-estudiantil-del-68-el-derecho-de-resistencia",
+      "title": "Movimieno Estudiantil del 68: El derecho de resistencia",
+      "start": "2026-12-10T12:00:00-06:00",
+      "end": "2026-12-10T13:00:00-06:00",
+      "venue": "CCU Tlatelolco, Memorial del 68",
+      "address": "Ciudad de México, CDMX, México",
+      "url": "https://www.cultura.unam.mx/evento/movimieno-estudiantil-del-68-el-derecho-de-resistencia",
+      "category": "Especiales",
+      "description": "Event details and admission information are available at the official Cultura UNAM listing.",
+      "price": "",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "cultura-unam",
       "source_id": "la-fam-en-la-neza",
       "title": "La FaM en la Neza",
       "start": "2026-12-03T20:00:00-06:00",
@@ -1683,20 +1641,6 @@
     },
     {
       "source": "cdmx365",
-      "source_id": "musica-del-corazon-2026-11-30",
-      "title": "Música del Corazón",
-      "start": "2026-11-30T17:00:00-06:00",
-      "end": "2026-11-30T19:00:00-06:00",
-      "venue": "Sala Silvestre Revueltas",
-      "address": "Tlalpan, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/musica-del-corazon-2026-11-30",
-      "category": "Música en Vivo",
-      "description": "Un ensamble musical de personas con discapacidad presenta arreglos propios como 'Ocaso', 'Pireni' y 'Phrygian' de Daniel Álvarez Padilla, junto a covers como 'S...",
-      "price": "",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "cdmx365",
       "source_id": "el-lago-de-los-cisnes-2026-11-30",
       "title": "El Lago de los Cisnes en Teatro Metropólitan",
       "start": "2026-11-30T20:00:00-06:00",
@@ -1739,20 +1683,6 @@
     },
     {
       "source": "cdmx365",
-      "source_id": "the-gundam-base-experiencia-pop-up-de-gunpla-2026-11-27",
-      "title": "The Gundam Base, experiencia pop-up de Gunpla",
-      "start": "2026-11-30T10:00:00-06:00",
-      "end": "2026-11-30T12:00:00-06:00",
-      "venue": "Bandai Namco Shop",
-      "address": "Nápoles, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/the-gundam-base-experiencia-pop-up-de-gunpla-2026-11-27",
-      "category": "Experiencias",
-      "description": "Bandai Namco regresa a Polanco con The Gundam Base: 24 días de lanzamientos exclusivos de Gunpla, kits de edición limitada y estatuas a escala real de Gundam. L...",
-      "price": "",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "cdmx365",
       "source_id": "cdmx-la-pastor-party-2026-11-27",
       "title": "CDMX La Pastor Party",
       "start": "2026-11-30T18:00:00-06:00",
@@ -1777,20 +1707,6 @@
       "category": "Música en Vivo",
       "description": "Camerata Opus 11, consorcio barroco de 11 músicos especializados, interpreta Las Cuatro Estaciones de Vivaldi con instrumentos de época y afinaciones históricas...",
       "price": "$450 – $600",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "cdmx365",
-      "source_id": "only-allstarz-btch-2026-11-21",
-      "title": "Only Allstarz B!tch",
-      "start": "2026-11-30T14:00:00-06:00",
-      "end": "2026-11-30T16:00:00-06:00",
-      "venue": "Instituto Mexicano de la Juventud",
-      "address": "San Rafael, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/only-allstarz-btch-2026-11-21",
-      "category": "Música en Vivo",
-      "description": "Only Allstarz B!tch reúne a varios artistas del under en su primera edición en el Instituto Mexicano de la Juventud. El cartel presenta lo mejor de la escena in...",
-      "price": "",
       "status": "CONFIRMED"
     },
     {
@@ -1851,6 +1767,20 @@
     },
     {
       "source": "cdmx365",
+      "source_id": "cirque-du-soleil-echo-2026-11-12",
+      "title": "Cirque du Soleil ECHO",
+      "start": "2026-11-30T21:00:00-06:00",
+      "end": "2026-11-30T23:00:00-06:00",
+      "venue": "Gran Carpa Santa Fe",
+      "address": "Santa Fe, Ciudad de México, CDMX, México",
+      "url": "https://www.cdmx365.com/es/evento/cirque-du-soleil-echo-2026-11-12",
+      "category": "Experiencias",
+      "description": "Cirque du Soleil trae su más reciente producción itinerante ECHO a la Ciudad de México bajo la Gran Carpa Santa Fe. El espectáculo se presenta durante cuatro dí...",
+      "price": "",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "cdmx365",
       "source_id": "volver-al-bosque",
       "title": "Volver al Bosque",
       "start": "2026-11-30T20:00:00-06:00",
@@ -1874,6 +1804,20 @@
       "url": "https://www.cdmx365.com/es/evento/nino-perdido",
       "category": "Teatro",
       "description": "Manuel Andrés está a punto de quitarse la vida después de un día terrible, pero una mujer que dice ser su hada madrina lo detiene y le promete un don que lo cam...",
+      "price": "",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "cdmx365",
+      "source_id": "musica-del-corazon-2026-11-30",
+      "title": "Música del Corazón",
+      "start": "2026-11-30T17:00:00-06:00",
+      "end": "2026-11-30T19:00:00-06:00",
+      "venue": "Sala Silvestre Revueltas",
+      "address": "Tlalpan, Ciudad de México, CDMX, México",
+      "url": "https://www.cdmx365.com/es/evento/musica-del-corazon-2026-11-30",
+      "category": "Música en Vivo",
+      "description": "Un ensamble musical de personas con discapacidad presenta arreglos propios como 'Ocaso', 'Pireni' y 'Phrygian' de Daniel Álvarez Padilla, junto a covers como 'S...",
       "price": "",
       "status": "CONFIRMED"
     },
@@ -1923,8 +1867,8 @@
       "source": "cdmx365",
       "source_id": "el-rey-leon-2026-09-20",
       "title": "El Rey León en Teatro Telcel",
-      "start": "2026-12-01T20:30:00-06:00",
-      "end": "2026-12-01T22:30:00-06:00",
+      "start": "2026-12-01T20:00:00-06:00",
+      "end": "2026-12-01T22:00:00-06:00",
       "venue": "Teatro Telcel",
       "address": "Granada, Ciudad de México, CDMX, México",
       "url": "https://www.cdmx365.com/es/evento/el-rey-leon-2026-09-20",
@@ -1945,20 +1889,6 @@
       "category": "Literario",
       "description": "Linda Keegan y Fefe Silva traen un nuevo libro de liderazgo a la escena profesional de CDMX, con un lanzamiento íntimo en Makan que combina comida singapurense,...",
       "price": "$499",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "cdmx365",
-      "source_id": "cirque-du-soleil-echo-2026-11-12",
-      "title": "Cirque du Soleil ECHO",
-      "start": "2026-12-01T21:00:00-06:00",
-      "end": "2026-12-01T23:00:00-06:00",
-      "venue": "Gran Carpa Santa Fe",
-      "address": "Santa Fe, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/cirque-du-soleil-echo-2026-11-12",
-      "category": "Experiencias",
-      "description": "Cirque du Soleil trae su más reciente producción itinerante ECHO a la Ciudad de México bajo la Gran Carpa Santa Fe. El espectáculo se presenta durante cuatro dí...",
-      "price": "",
       "status": "CONFIRMED"
     },
     {
@@ -3149,20 +3079,6 @@
       "category": "Conciertos y Festivales",
       "description": "Bronco celebra 47 años de trayectoria con El Gran Baile, un espectáculo que rinde homenaje a los grandes bailes de los años 90 y a la Broncomanía que marcó a to...",
       "price": "$565 – $2,887",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "cdmx365",
-      "source_id": "platanito-un-toston-de-risas-2026-12-05",
-      "title": "Platanito Un Tostón de Risas",
-      "start": "2026-12-05T21:00:00-06:00",
-      "end": "2026-12-05T23:00:00-06:00",
-      "venue": "Foro Red Access",
-      "address": "Coyoacán, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/platanito-un-toston-de-risas-2026-12-05",
-      "category": "Comedia",
-      "description": "Platanito llega al Foro Red Access con 50 años de trayectoria en la comedia y su humor de personajes que todos conocen. Ha trabajado con televisoras grandes de...",
-      "price": "",
       "status": "CONFIRMED"
     },
     {
