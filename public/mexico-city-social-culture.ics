@@ -8,89 +8,30 @@ REFRESH-INTERVAL:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:America/Mexico_City
 BEGIN:VEVENT
-SUMMARY:🆓 Caminatas FIV a los Petrograbados en el Cerro del Guerrero
-DTSTART;TZID=America/Mexico_City:20261205T073000
-DTEND;TZID=America/Mexico_City:20261205T093000
-DTSTAMP:20261205T075945Z
-UID:7affdd27889346a785e857d0@cdmx-social-calendar
-CATEGORIES:Community event
-DESCRIPTION:Community event\n\nAdmission: FREE\n\nSábado 5 de diciembre d
- el 2026 | FARO Indios Verdes | 8 horas. Conecta con la historia prehispán
- ica de nuestro entorno en una emocionante caminata hacia los petrograbados
-  del Cerro del Guerrero. Explora la riqueza natural del Parque Nacional El
-  Tepeyac en compañía de la comunidad de la FARO. ¡Recuerda llevar ropa 
- cómoda\, protector solar\, sombrero y agua para el recorrido! La cita es 
- a las 7:30 horas El recorrido de 8 a 11 a.m.&nbsp\; Cita: 7:30 horas en FA
- RO Indios Verdes. Salida: 8 horas.&nbsp\;\n\nSource: tianguis-cdmx\n\nhttp
- s://www.tianguis.net/cartelera/42289
-LOCATION:FARO Indios Verdes\, Av. Huitzilihuitl 51 \, Santa Isabel Tola\, 
- Gustavo A. Madero\, C.P. 07010\, Cuidad de México\, Ciudad de México\, C
- DMX\, México
+SUMMARY:🆓 Amor eterno por siempre: Juan Gabriel
+DTSTART;TZID=America/Mexico_City:20261205T100000
+DTEND;TZID=America/Mexico_City:20261205T120000
+DTSTAMP:20261205T203951Z
+UID:ab9b51799d860769093ac72a@cdmx-social-calendar
+CATEGORIES:Museos y Exposiciones
+DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nLa muestra reúne 
+ artículos personales del cantautor como chaquetas\, zapatos\, fotografía
+ s\, pinturas\, cuadros\, premios y antigüedades\, entre otros\, en una mu
+ seografía íntima y cercana para conocer su historia artística\, los cua
+ les llegan por primera vez a la Ciudad de México.\n\nSource: tianguis-cdm
+ x\n\nhttps://www.tianguis.net/cartelera/41385
+LOCATION:Palacio Postal\, Calle de Tacuba 1  \, Centro (Área 1)\, Cuauht
+ émoc\, C.P. 06000\, Cuidad de México\, Ciudad de México\, CDMX\, Méxic
+ o
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://www.tianguis.net/cartelera/42289
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bazar navideño francés en la Alianza Francesa Polanco
-DTSTART;TZID=America/Mexico_City:20261205T090000
-DTEND;TZID=America/Mexico_City:20261205T110000
-DTSTAMP:20261205T075945Z
-UID:673bd7f6f5ef83f5520d1261@cdmx-social-calendar
-CATEGORIES:Mercados y Bazares
-DESCRIPTION:Mercados y Bazares\n\nAdmission: $50\n\nEl bazar navideño fra
- ncés de México Accueil\, con más de 30 años\, llena este fin de semana
-  la Alianza Francesa de Polanco con decenas de puestos de regalos\, ador..
- .\n\nSource: cdmx365\n\nhttps://www.cdmx365.com/es/evento/bazar-navideno-f
- rances-en-la-alianza-francesa-polanco-2026-12-05
-LOCATION:Alianza Francesa Polanco\, Polanco\, Ciudad de México\, CDMX\, M
- éxico
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.cdmx365.com/es/evento/bazar-navideno-frances-en-la-alianza
- -francesa-polanco-2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tianguis de antigüedades del Jardín Ignacio Chávez
-DTSTART;TZID=America/Mexico_City:20261205T090000
-DTEND;TZID=America/Mexico_City:20261205T110000
-DTSTAMP:20261205T075945Z
-UID:40d7cee7b46bed60b494b103@cdmx-social-calendar
-CATEGORIES:Mercados y Bazares
-DESCRIPTION:Mercados y Bazares\n\nCada fin de semana\, el Jardín Dr. Igna
- cio Chávez\, en la Doctores\, frente al Jardín Pushkin sobre avenida Cua
- uhtémoc\, se llena de puestos con antigüedades\, jugue...\n\nSource: cdm
- x365\n\nhttps://www.cdmx365.com/es/evento/tianguis-de-antiguedades-del-jar
- din-ignacio-chavez-2026-12-05
-LOCATION:Jardín Pushkin\, Roma Norte\, Ciudad de México\, CDMX\, México
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.cdmx365.com/es/evento/tianguis-de-antiguedades-del-jardin-
- ignacio-chavez-2026-12-05
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tianguis de juguetes de Balderas
-DTSTART;TZID=America/Mexico_City:20261205T090000
-DTEND;TZID=America/Mexico_City:20261205T110000
-DTSTAMP:20261205T075945Z
-UID:18678c726a563441c8b2290c@cdmx-social-calendar
-CATEGORIES:Mercados y Bazares
-DESCRIPTION:Mercados y Bazares\n\nCada fin de semana\, coleccionistas se i
- nstalan en el Parque Tolsá\, frente a la Biblioteca de México y junto al
-  metro Balderas\, con carritos de colección\, figura...\n\nSource: cdmx36
- 5\n\nhttps://www.cdmx365.com/es/evento/tianguis-de-juguetes-de-balderas-20
- 26-12-05
-LOCATION:Biblioteca de México\, Centro Histórico\, Ciudad de México\, C
- DMX\, México
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-URL:https://www.cdmx365.com/es/evento/tianguis-de-juguetes-de-balderas-202
- 6-12-05
+URL:https://www.tianguis.net/cartelera/41385
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bazar Sábado: artesanías y arte en San Ángel
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c2acbfa38819258eb36fac88@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nDesde 1960\, una casona de la Plaza San 
@@ -109,7 +50,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Cierre de Talleres
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:29cf2dba1d01df94005f6473@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural La Pir
@@ -128,10 +69,30 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42523
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Cuarta Feria del Calientito
+DTSTART;TZID=America/Mexico_City:20261205T100000
+DTEND;TZID=America/Mexico_City:20261205T120000
+DTSTAMP:20261205T203951Z
+UID:9979cc6b3e4dff449cada404@cdmx-social-calendar
+CATEGORIES:Festivales y Ferias
+DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\n¡Ven a disfrutar de
+ l sabor\, la tradición y el calor de nuestra comunidad!&nbsp\; Te invitam
+ os a la Cuarta Feria del Calientito. ¡No faltes y sé parte de esta gran 
+ celebración llena de antojitos\, artesanías y música en vivo!&nbsp\; Di
+ rección: Av. del Maestro esquina Río Amecameca\, San Juan Ixtayopan\, Al
+ caldía Tláhuac\, Ciudad de México.\n\nSource: tianguis-cdmx\n\nhttps://
+ www.tianguis.net/cartelera/42567
+LOCATION:San Juan Ixtayopan\, Lázaro Cárdenas 14 \, La Asunción\, Tláh
+ uac\, C.P. 13000\, Cuidad de México\, Ciudad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42567
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Exhibición de Joyería Artesanal
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0303358bca1f9c1d5eac4e48@cdmx-social-calendar
 CATEGORIES:Festivales y Ferias
 DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nCentro Cultural La P
@@ -151,11 +112,29 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42687
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Feria de la Barbacoa
+DTSTART;TZID=America/Mexico_City:20261205T100000
+DTEND;TZID=America/Mexico_City:20261205T120000
+DTSTAMP:20261205T203951Z
+UID:20aae75ee5c3299b34a4be54@cdmx-social-calendar
+CATEGORIES:Festivales y Ferias
+DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nDurante nueve días
+ \, los asistentes podrán probar distintas preparaciones\, conocer las té
+ cnicas artesanales de cocción y disfrutar de actividades culturales.\n\nS
+ ource: tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/42590
+LOCATION:PLAZA CÍVICA DE SAN SALVADOR CUAUHTENCO\, Secc III  \, San Salva
+ dor Cuauhtenco\, Milpa Alta\, C.P. 12300\, Cuidad de México\, Ciudad de M
+ éxico\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42590
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Habitar-Nos Palabra y movimiento: habitar el cuerpo desde la 
  resistencia y el autocuidado
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d250e042d5aaa44cf511fb31@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUTOPÍA Tecoloxtitlán
@@ -175,10 +154,71 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42560
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 INAHfest
+DTSTART;TZID=America/Mexico_City:20261205T100000
+DTEND;TZID=America/Mexico_City:20261205T120000
+DTSTAMP:20261205T203951Z
+UID:1adef4c964ae0b4a24c4d9cf@cdmx-social-calendar
+CATEGORIES:Festivales y Ferias
+DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nTres días de conver
+ satorios\, talleres\, visitas guiadas y presentaciones editoriales en el c
+ orazón del Centro Histórico de la Ciudad de México. Celebramos el 61 an
+ iversario del Museo Nacional de las Culturas del Mundo con actividades gra
+ tuitas para toda la familia.\n\nSource: tianguis-cdmx\n\nhttps://www.tiang
+ uis.net/cartelera/42592
+LOCATION:Museo Nacional de las Culturas del Mundo\, Moneda 13 \, Centro (
+ Área 1)\, Cuauhtémoc\, C.P. 06000\, Cuidad de México\, Ciudad de Méxic
+ o\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42592
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🆓 Lo que recuerda un Banco: 35 años del Archivo Histórico de 
+ Banamex
+DTSTART;TZID=America/Mexico_City:20261205T100000
+DTEND;TZID=America/Mexico_City:20261205T120000
+DTSTAMP:20261205T203951Z
+UID:745735eb9738129b241821a4@cdmx-social-calendar
+CATEGORIES:Museos y Exposiciones
+DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\n"Una muestra que r
+ econoce más de tres décadas de trabajo dedicadas a la preservación\, or
+ ganización y difusión de la memoria documental del país. Actualmente\, 
+ el Archivo Histórico Banamex resguarda más de 120 mil unidades documenta
+ les\, así como colecciones numismáticas\, fotográficas\, audiovisuales
+ \, bibliográficas y museográficas que permiten conocer la evolución de 
+ la actividad económica\, empresarial y social de México durante más de 
+ dos siglos. Como parte de esta conmemoración\, la exposición reú\n\nSou
+ rce: tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/40945
+LOCATION:Museo Foro Valparaíso\, Venustiano Carranza 60 \, Centro (Área 
+ 1)\, Cuauhtémoc\, C.P. 06000\, Cuidad de México\, Ciudad de México\, CD
+ MX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/40945
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🆓 Marea Boreal
+DTSTART;TZID=America/Mexico_City:20261205T100000
+DTEND;TZID=America/Mexico_City:20261205T120000
+DTSTAMP:20261205T203951Z
+UID:73792d5ea0f11ebf3e3f65ce@cdmx-social-calendar
+CATEGORIES:Festivales y Ferias
+DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nFestivales y ferias&
+ nbsp\;\n\nSource: tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/4275
+ 6
+LOCATION:Parque Hundido Azcapotzalco\, Castilla Oriente 155 \, Los Reyes\,
+  Azcapotzalco\, C.P. 02010\, Cuidad de México\, Ciudad de México\, CDMX
+ \, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42756
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Plaza del Ángel: antigüedades los sábados
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:20983804750a004ff2ce3f75@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nEl centro de antigüedades de la Plaza d
@@ -194,10 +234,29 @@ URL:https://www.cdmx365.com/es/evento/plaza-del-angel-antiguedades-los-sab
  ados-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Poética de la geometría
+DTSTART;TZID=America/Mexico_City:20261205T100000
+DTEND;TZID=America/Mexico_City:20261205T120000
+DTSTAMP:20261205T203951Z
+UID:a840316a358de83bbd8474e9@cdmx-social-calendar
+CATEGORIES:Museos y Exposiciones
+DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\n&nbsp\;Esculturas 
+ de Juan Álvarez del Castillo”\, integrada por 73 piezas que exploran el
+  ritmo\, el equilibrio y la ilusión de movimiento a través de formas geo
+ métricas\n\nSource: tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/4
+ 1998
+LOCATION:Museo vivo del Muralismo\, República de Argentina 28 \, Centro (
+ Área 3)\, Cuauhtémoc\, C.P. 06020\, Cuidad de México\, Ciudad de Méxic
+ o\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/41998
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Raúl Silva: Gateway
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b3b16338724dd20ca6de1cb1@cdmx-social-calendar
 CATEGORIES:Museos y Exposiciones
 DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nEl artista Raúl S
@@ -220,7 +279,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Richard Prince: Cuéntamelo todo
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:9ede70cfa5d8e96e075d3604@cdmx-social-calendar
 CATEGORIES:Community event
 DESCRIPTION:Community event\n\nAdmission: FREE\n\nLa primera gran exposici
@@ -243,7 +302,7 @@ BEGIN:VEVENT
 SUMMARY:The Gundam Base\, experiencia pop-up de Gunpla
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:88895c4f69379a0111918f2e@cdmx-social-calendar
 CATEGORIES:Experiencias
 DESCRIPTION:Experiencias\n\nBandai Namco regresa a Polanco con The Gundam 
@@ -261,7 +320,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Yerbarteras/Experiencia Temazcal
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:3cb406b82e5fa477cdf76776@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nSesión de temazcal tra
@@ -282,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Álvaro Urbano: Helén
 DTSTART;TZID=America/Mexico_City:20261205T100000
 DTEND;TZID=America/Mexico_City:20261205T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:926d5d87f221416d6dbdbbca@cdmx-social-calendar
 CATEGORIES:Museos y Exposiciones
 DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nLa exposición Hel
@@ -305,7 +364,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Cuerpo en Cautiverio
 DTSTART;TZID=America/Mexico_City:20261205T103000
 DTEND;TZID=America/Mexico_City:20261205T123000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:54584d3cb478dac25d308d55@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural La Pir
@@ -328,7 +387,7 @@ BEGIN:VEVENT
 SUMMARY:Taller de ikebana
 DTSTART;TZID=America/Mexico_City:20261205T103000
 DTEND;TZID=America/Mexico_City:20261205T123000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:be34846aaa734abf391ca4b6@cdmx-social-calendar
 CATEGORIES:Clases y Talleres
 DESCRIPTION:Clases y Talleres\n\nAdmission: $550\n\nNancy de Apolonia Bot
@@ -345,7 +404,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 1er Torneo de Parkour
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5b028454b79766f12cd8edcc@cdmx-social-calendar
 CATEGORIES:Deporte
 DESCRIPTION:Deporte\n\nAdmission: FREE\n\nUn encuentro abierto para niñas
@@ -363,10 +422,31 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42697
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Bazar Navideño
+DTSTART;TZID=America/Mexico_City:20261205T110000
+DTEND;TZID=America/Mexico_City:20261205T130000
+DTSTAMP:20261205T203951Z
+UID:d9758279bf38869fcfb1eb2a@cdmx-social-calendar
+CATEGORIES:Festivales y Ferias
+DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nTe esperamos en el B
+ azar Navideño para disfrutar en familia y con tu mejor amigo peludo. Enco
+ ntrarás: Artesanías y regalos únicos Deliciosa gastronomía de temporad
+ a Piñatas&nbsp\; Venta de flor de Nochebuena ¡Posada navideña! Caminata
+  perruna&nbsp\; Fechas: 1er fin de semana: 4\, 5 y 6 de diciembre 2do fin 
+ de semana: 10\, 11 y 12 de diciembre 3er fin de semana: 18\, 19 y 20 de di
+ ciembre Posada: 20 de Diciembre a las 18:30\n\nSource: tianguis-cdmx\n\nht
+ tps://www.tianguis.net/cartelera/42568
+LOCATION:Paseo Nuevo\, Paseo Nuevo  \, San Francisco Tlaltenco\, Tláhuac
+ \, C.P. 13400\, Cuidad de México\, Ciudad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42568
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Cafe y Chocolate Fest
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e7eca0c349f86fe152afb115@cdmx-social-calendar
 CATEGORIES:Festivales y Ferias
 DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nEste sábado 5 y dom
@@ -386,7 +466,7 @@ BEGIN:VEVENT
 SUMMARY:Café Chocolate Fest Navideño 2026
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8234a86207907e9a62e1bf4d@cdmx-social-calendar
 CATEGORIES:Comida y Bebidas
 DESCRIPTION:Comida y Bebidas\n\nFestival navideño gratuito en el Palacio 
@@ -406,7 +486,7 @@ SUMMARY:Diálogo\nHombres fuera del molde: Historias para romper estereoti
  pos
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:223f04a067a719097257ae31@cdmx-social-calendar
 CATEGORIES:Conferencias y presentaciones
 DESCRIPTION:Conferencias y presentaciones\n\nEvent details and admission i
@@ -424,7 +504,7 @@ BEGIN:VEVENT
 SUMMARY:El Cascanueces\, ballet con música en vivo
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:cf35f9994d5cd62374b19d74@cdmx-social-calendar
 CATEGORIES:Danza
 DESCRIPTION:Danza\n\nBallet Ensamble de México presenta El Cascanueces co
@@ -443,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Impresión de grabados
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a6d2864e0ba15125f7dba905@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nColegio de San Ildefon
@@ -466,7 +546,7 @@ BEGIN:VEVENT
 SUMMARY:Michiposada Miau Fest 2026
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:93e73122fb08a5ff8142a4f8@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nFestival navideño gatuno y gratuit
@@ -483,7 +563,7 @@ BEGIN:VEVENT
 SUMMARY:Plant Fest\, bazar de plantas
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:02fa50cedbdf1d7f46adea3b@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nTres pisos de plantas\, macetas artesana
@@ -500,7 +580,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller: Teatro para todos (A partir de 16 años)
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:7d62c3487abdb14c017583a2@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUtopía Centli Topilej
@@ -518,7 +598,7 @@ BEGIN:VEVENT
 SUMMARY:Tianguis Cultural del Chopo
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:666bee484fcf2ad718e2f31b@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nDesde 1980\, el Tianguis Cultural del Ch
@@ -537,7 +617,7 @@ BEGIN:VEVENT
 SUMMARY:Ópera MET: Samson et Dalila en Auditorio Nacional
 DTSTART;TZID=America/Mexico_City:20261205T110000
 DTEND;TZID=America/Mexico_City:20261205T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:002f88ca5e81a56dc7b48357@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nLa Metropolitan Opera transmite en vivo desde Nueva 
@@ -554,7 +634,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Atardecer Cultural: Cierre de actividades
 DTSTART;TZID=America/Mexico_City:20261205T120000
 DTEND;TZID=America/Mexico_City:20261205T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:926318dea8ea5e1956f72ba5@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nUTOPIA Azcapilli S
@@ -574,7 +654,7 @@ BEGIN:VEVENT
 SUMMARY:BichyCon IV Awards
 DTSTART;TZID=America/Mexico_City:20261205T120000
 DTEND;TZID=America/Mexico_City:20261205T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0f7a2595547296a997c84328@cdmx-social-calendar
 CATEGORIES:Experiencias
 DESCRIPTION:Experiencias\n\nAdmission: $350 – $750\n\nLa cuarta edición
@@ -588,10 +668,27 @@ TRANSP:TRANSPARENT
 URL:https://www.cdmx365.com/es/evento/bichycon-iv-awards-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Caravana Aquelarre Cultural
+DTSTART;TZID=America/Mexico_City:20261205T120000
+DTEND;TZID=America/Mexico_City:20261205T140000
+DTSTAMP:20261205T203951Z
+UID:727fc6a8c372aee4dc790be3@cdmx-social-calendar
+CATEGORIES:Festivales y Ferias
+DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nDisfruta de una jorn
+ ada llena de arte y creatividad con cuentacuentos\, teatro\, talleres y ar
+ tes ascéticas para toda la familia.&nbsp\;\n\nSource: tianguis-cdmx\n\nht
+ tps://www.tianguis.net/cartelera/42755
+LOCATION:Glorieta Tierra Nueva\, Tierra Nueva  \, Tierra Nueva\, Azcapotza
+ lco\, C.P. 02130\, Cuidad de México\, Ciudad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42755
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 El Árbol Danzante
 DTSTART;TZID=America/Mexico_City:20261205T120000
 DTEND;TZID=America/Mexico_City:20261205T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d8f03ae971d562cef5725cf2@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural La Pir
@@ -614,7 +711,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Rodemos: La Paz nos mueve
 DTSTART;TZID=America/Mexico_City:20261205T120000
 DTEND;TZID=America/Mexico_City:20261205T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:f8679f148d61c987f0d38385@cdmx-social-calendar
 CATEGORIES:Festivales y Ferias
 DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nCalle Hidalgo e inst
@@ -634,7 +731,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Teatro: Descubrimos algo llamado teatro
 DTSTART;TZID=America/Mexico_City:20261205T120000
 DTEND;TZID=America/Mexico_City:20261205T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d1f5030b66a1088fbd7d7c34@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nParque Ejidos | San Fra
@@ -657,7 +754,7 @@ BEGIN:VEVENT
 SUMMARY:Weihnachtsmarkt 2026\, mercado navideño alemán
 DTSTART;TZID=America/Mexico_City:20261205T120000
 DTEND;TZID=America/Mexico_City:20261205T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:732a802168ef3f9750777a2e@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nEl Goethe-Institut abre sus puertas en R
@@ -676,7 +773,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Semana del Espacio
 DTSTART;TZID=America/Mexico_City:20261205T123000
 DTEND;TZID=America/Mexico_City:20261205T143000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8670ab4920d63b51465c4e71@cdmx-social-calendar
 CATEGORIES:Congresos y Convenciones
 DESCRIPTION:Congresos y Convenciones\n\nAdmission: FREE\n\nMuseo Yancuic |
@@ -698,7 +795,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Cantos a la Memoria.
 DTSTART;TZID=America/Mexico_City:20261205T130000
 DTEND;TZID=America/Mexico_City:20261205T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:cf79ba5426bf73c4353d664e@cdmx-social-calendar
 CATEGORIES:Eventos literarios
 DESCRIPTION:Eventos literarios\n\nAdmission: FREE\n\nCasa Refugio de la Me
@@ -718,7 +815,7 @@ BEGIN:VEVENT
 SUMMARY:Duelo de Brujos o de Cómo un Día Pierdes la Creatividad
 DTSTART;TZID=America/Mexico_City:20261205T130000
 DTEND;TZID=America/Mexico_City:20261205T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d60069a507c3ff205961cc07@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $302\n\nJengibre Teatro lleva al Centro C
@@ -737,7 +834,7 @@ BEGIN:VEVENT
 SUMMARY:Narración\nLa UNAM: memoria y voz
 DTSTART;TZID=America/Mexico_City:20261205T130000
 DTEND;TZID=America/Mexico_City:20261205T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:11bc3199f2e39e93b5d3cc15@cdmx-social-calendar
 CATEGORIES:Especiales
 DESCRIPTION:Especiales\n\nEvent details and admission information are avai
@@ -753,7 +850,7 @@ BEGIN:VEVENT
 SUMMARY:Simifest By BBVA 2026
 DTSTART;TZID=America/Mexico_City:20261205T130000
 DTEND;TZID=America/Mexico_City:20261205T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b96ff8d73baa00006fa32c00@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nSimifest by BBVA regresa al Autódr
@@ -767,10 +864,28 @@ TRANSP:TRANSPARENT
 URL:https://www.cdmx365.com/es/evento/simifest-by-bbva-2026-12-05
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 TRUEQUE POR OBRA EN FARO ARAGÓN
+DTSTART;TZID=America/Mexico_City:20261205T130000
+DTEND;TZID=America/Mexico_City:20261205T150000
+DTSTAMP:20261205T203951Z
+UID:d4b8a15691b50c74d6be8dfe@cdmx-social-calendar
+CATEGORIES:Recorridos
+DESCRIPTION:Recorridos\n\nAdmission: FREE\n\nEjercicio colaborativo de los
+  productos elaborados durante los talleres de foto análoga para trueque d
+ e obra. #CarteleraCdMx #Talleres\n\nSource: tianguis-cdmx\n\nhttps://www.t
+ ianguis.net/cartelera/42727
+LOCATION:FARO Aragón\, av. 517  \, San Juan de Aragón I Sección\, Gusta
+ vo A. Madero\, C.P. 07969\, Cuidad de México\, Ciudad de México\, CDMX\,
+  México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42727
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Fuego Flamenco II
 DTSTART;TZID=America/Mexico_City:20261205T131500
 DTEND;TZID=America/Mexico_City:20261205T151500
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:13efc4fd3aafd254afe5d991@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural La Pir
@@ -792,7 +907,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Inauguración exposición "CARTELES"
 DTSTART;TZID=America/Mexico_City:20261205T133000
 DTEND;TZID=America/Mexico_City:20261205T153000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:06e1d182532111c74edbf42f@cdmx-social-calendar
 CATEGORIES:Museos y Exposiciones
 DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nSábado 5 de dicie
@@ -814,7 +929,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Presentación AIEC: Teatro y mimo Cascarazo
 DTSTART;TZID=America/Mexico_City:20261205T133000
 DTEND;TZID=America/Mexico_City:20261205T153000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4bc1e128624ca06cdac58939@cdmx-social-calendar
 CATEGORIES:Eventos literarios
 DESCRIPTION:Eventos literarios\n\nAdmission: FREE\n\nUnidad habitacional d
@@ -835,7 +950,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Serendipia literaria Infantil y Juvenil
 DTSTART;TZID=America/Mexico_City:20261205T133000
 DTEND;TZID=America/Mexico_City:20261205T153000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2545070f8d243f64279d5025@cdmx-social-calendar
 CATEGORIES:Eventos literarios
 DESCRIPTION:Eventos literarios\n\nAdmission: FREE\n\nLibro Club Ollin | Tl
@@ -858,7 +973,7 @@ SUMMARY:🆓 Artefacto para imaginar el espacio | Taller de artes plástic
  as con el Equipo Alas y Raíces
 DTSTART;TZID=America/Mexico_City:20261205T140000
 DTEND;TZID=America/Mexico_City:20261205T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:285d6f9a4cd4b51b085ee4be@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nMuseo Yancuic | Sábad
@@ -881,7 +996,7 @@ SUMMARY:🆓 Ensamble de Alientos de la CDMX | Agrupaciones Musicales de l
  a Secretaría de Cultura de la CDMX
 DTSTART;TZID=America/Mexico_City:20261205T140000
 DTEND;TZID=America/Mexico_City:20261205T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:36da1b07cd118c2b5d18ce18@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nMuseo Yancuic | Sá
@@ -903,7 +1018,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 LiberESCUCHANDO la literatura
 DTSTART;TZID=America/Mexico_City:20261205T140000
 DTEND;TZID=America/Mexico_City:20261205T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:db0fedb458b38503fbd53afe@cdmx-social-calendar
 CATEGORIES:Eventos literarios
 DESCRIPTION:Eventos literarios\n\nAdmission: FREE\n\nSábado 05 de diciemb
@@ -924,7 +1039,7 @@ BEGIN:VEVENT
 SUMMARY:Only Allstarz B!tch
 DTSTART;TZID=America/Mexico_City:20261205T140000
 DTEND;TZID=America/Mexico_City:20261205T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1f79a7137025c492f23ff63c@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nOnly Allstarz B!tch reúne a varios artista
@@ -941,7 +1056,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Pensar la vida y la muerte a través de las artes
 DTSTART;TZID=America/Mexico_City:20261205T140000
 DTEND;TZID=America/Mexico_City:20261205T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:dc2bb707e9ca8940b7a782f7@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nPresentación de piezas
@@ -960,7 +1075,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Memorias.
 DTSTART;TZID=America/Mexico_City:20261205T141000
 DTEND;TZID=America/Mexico_City:20261205T161000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:6ec37a9f1e73f97f6e4e0fa4@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural La Pir
@@ -980,10 +1095,33 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42535
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 CIERRE DE ÓPTICAS Y PROYECTOS 2026 - TEATRO EN FARO ARAGÓN
+DTSTART;TZID=America/Mexico_City:20261205T150000
+DTEND;TZID=America/Mexico_City:20261205T170000
+DTSTAMP:20261205T203951Z
+UID:75a9ec42d901d4b7633495e5@cdmx-social-calendar
+CATEGORIES:Artes Escénicas
+DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nEste bloque de presenta
+ ciones reúne el trabajo formativo y creativo desarrollado en los talleres
+  de artes escénicas del recinto. La jornada inicia con «No es lo que se 
+ dice sino lo que se hace»\, a cargo del tallerista Antonio Octavio Salas 
+ Cerda\, una muestra centrada en la lectura\, comprensión y análisis de t
+ extos dramáticos\, así como en los ejercicios prácticos de escenotecnia
+ \, dirección de actores y actuación. Posteriormente\, la programación c
+ ontinúa con «Personajes y Monólogos Teatrales»\, dir\n\nSource: tiangu
+ is-cdmx\n\nhttps://www.tianguis.net/cartelera/42729
+LOCATION:FARO Aragón\, av. 517  \, San Juan de Aragón I Sección\, Gusta
+ vo A. Madero\, C.P. 07969\, Cuidad de México\, Ciudad de México\, CDMX\,
+  México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42729
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Exponenciales de la FARO
 DTSTART;TZID=America/Mexico_City:20261205T150000
 DTEND;TZID=America/Mexico_City:20261205T170000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c5060640860be71f013ba62a@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nExposición de Retrato 
@@ -1004,7 +1142,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 De la Independencia a la Nochebuena
 DTSTART;TZID=America/Mexico_City:20261205T152000
 DTEND;TZID=America/Mexico_City:20261205T172000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:18e9bd343e7fa78584db76b7@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nDesarrollar en el parti
@@ -1021,10 +1159,33 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42694
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 25N en Utopías | Ximbo: 30 años de Hip hop y resistencia
+DTSTART;TZID=America/Mexico_City:20261205T153000
+DTEND;TZID=America/Mexico_City:20261205T173000
+DTSTAMP:20261205T203951Z
+UID:8c0033e5c9f4de450365a2cd@cdmx-social-calendar
+CATEGORIES:Música y Conciertos
+DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nEn el marco del 25N
+ \, Día Internacional de la Eliminación de la Violencia contra las Mujere
+ s las UTOPÍAS presentan a Jimena de Santiago\, conocida como Ximbo\, una 
+ de las pioneras del Hip hop en México\, quien celebra 30 años de trayect
+ oria musical. Su propuesta combina rap\, sonidos latinoamericanos y ritmos
+  bailables\, con letras honestas y contundentes que abordan la igualdad de
+  género\, la denuncia social y la violencia feminicida. A través de su m
+ úsica\, Ximbo impulsa el diálogo social y consolida\n\nSource: tianguis-
+ cdmx\n\nhttps://www.tianguis.net/cartelera/42718
+LOCATION:UTOPÍA Mixiuhca\, Viaducto Río de la Piedad 6 \, Granjas Méxic
+ o\, Iztacalco\, C.P. 08400\, Cuidad de México\, Ciudad de México\, CDMX
+ \, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42718
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Atardecer Cultural: Cierre de actividades
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d5e406c82639c244e24fa196@cdmx-social-calendar
 CATEGORIES:Festivales y Ferias
 DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nParque Tepocatl | Sa
@@ -1043,7 +1204,7 @@ BEGIN:VEVENT
 SUMMARY:Chinelofest 2026
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:62ebe4222b93657e01416fec@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nAdmission: $180\n\nChinelofest reú
@@ -1061,7 +1222,7 @@ BEGIN:VEVENT
 SUMMARY:Dinner in the Sky\, cena navideña
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:3bec6179494e1e59cbe98b76@cdmx-social-calendar
 CATEGORIES:Experiencias
 DESCRIPTION:Experiencias\n\nAdmission: $3\,800\n\nDinner in the Sky vuelve
@@ -1079,7 +1240,7 @@ BEGIN:VEVENT
 SUMMARY:Festival de Jazz de Polanco XXIII Edición
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:48e321e6c4ab7f16a10fa0c1@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nAdmission: $620 – $2\,360\n\nEl F
@@ -1098,7 +1259,7 @@ BEGIN:VEVENT
 SUMMARY:I love Dance CDMX en Estadio Alfredo Harp Helú
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1ab932ff2f08d713f39bd357@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nI love Dance CDMX lleva música ele
@@ -1115,7 +1276,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 La inolvidable Navidad de don Pantalone
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0818ae568837fabb4beeac05@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural José M
@@ -1138,7 +1299,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller de gráfica: Collage
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4bda6bae8c986693635ba0fa@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nAlma de Dirac | Cuauht
@@ -1156,7 +1317,7 @@ SUMMARY:🆓 Taller: Teatro para todos (Niñas y niños a partir de 6 año
  s)
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d0f9b7444d0f4b4ed69f0eb1@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUtopía Centli Topilej
@@ -1174,7 +1335,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Teatro: Jugando a través del tiempo
 DTSTART;TZID=America/Mexico_City:20261205T160000
 DTEND;TZID=America/Mexico_City:20261205T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e978a68bfcdf1439fc99e859@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nParque Tepocatl | Santo
@@ -1192,10 +1353,27 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42579
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Ballet  Folklórico Yetlanezi
+DTSTART;TZID=America/Mexico_City:20261205T170000
+DTEND;TZID=America/Mexico_City:20261205T190000
+DTSTAMP:20261205T203951Z
+UID:a36a76fd16f95204f5fc6086@cdmx-social-calendar
+CATEGORIES:Artes Escénicas
+DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nLa cultura y el talento
+  están de fiesta.&nbsp\; Acompañamos a celebrar 36 años del Ballet Folk
+ lórico Yetlanezi.&nbsp\;\n\nSource: tianguis-cdmx\n\nhttps://www.tianguis
+ .net/cartelera/42754
+LOCATION:Foro Azcapotzalco\, Av. Cuitláhuac 1000 \, Pro-Hogar\, Azcapotza
+ lco\, C.P. 02600\, Cuidad de México\, Ciudad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42754
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:One Love… One Symphony - Mitchell Brunings
 DTSTART;TZID=America/Mexico_City:20261205T170000
 DTEND;TZID=America/Mexico_City:20261205T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:aa53e5ffd5205ccd90807ee8@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $390 – $1\,200\n\nMitchell Bru
@@ -1214,7 +1392,7 @@ SUMMARY:🆓 Presentación de Voces de la FARO: antología bilingüe de na
  rrativa y poesía
 DTSTART;TZID=America/Mexico_City:20261205T170000
 DTEND;TZID=America/Mexico_City:20261205T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:fad9fe8533844df626360f88@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nSábado 5 de diciembre
@@ -1238,7 +1416,7 @@ SUMMARY:🆓 Taller: Jugar para transformar. Niñas y niños a partir de 6
   años
 DTSTART;TZID=America/Mexico_City:20261205T170000
 DTEND;TZID=America/Mexico_City:20261205T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0a73341aa3f380a5868dfec7@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nParque Tepocatl | Sant
@@ -1257,7 +1435,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Tercera Muestra de cierre trimestral 2026
 DTSTART;TZID=America/Mexico_City:20261205T170000
 DTEND;TZID=America/Mexico_City:20261205T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b7f3bec528bf9b2e213be1f9@cdmx-social-calendar
 CATEGORIES:Festivales y Ferias
 DESCRIPTION:Festivales y Ferias\n\nAdmission: FREE\n\nViernes 04 y sábado
@@ -1277,7 +1455,7 @@ BEGIN:VEVENT
 SUMMARY:Aires nómadas | Programa Universitario de Música Actual
 DTSTART;TZID=America/Mexico_City:20261205T180000
 DTEND;TZID=America/Mexico_City:20261205T193000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b97b068a40868d8f34b299c2@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -1294,7 +1472,7 @@ BEGIN:VEVENT
 SUMMARY:Aires Nómadas: Trío D'Argent
 DTSTART;TZID=America/Mexico_City:20261205T180000
 DTEND;TZID=America/Mexico_City:20261205T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5b2180762c9bab1b63771acf@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $100\n\nEl Trío D'Argent presen
@@ -1313,7 +1491,7 @@ BEGIN:VEVENT
 SUMMARY:Gótica: Beethoven
 DTSTART;TZID=America/Mexico_City:20261205T180000
 DTEND;TZID=America/Mexico_City:20261205T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:f55ffb4bb0ba218c1834564e@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nUna experiencia sinfónica en tres 
@@ -1330,7 +1508,7 @@ BEGIN:VEVENT
 SUMMARY:Orquesta Filarmónica de la Ciudad de México: Concierto Navideño
 DTSTART;TZID=America/Mexico_City:20261205T180000
 DTEND;TZID=America/Mexico_City:20261205T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:7c65cc011f52076ef969e068@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nLa Orquesta Filarmónica de la Ciud
@@ -1349,7 +1527,7 @@ BEGIN:VEVENT
 SUMMARY:VII Festival Urtext: Creatividad
 DTSTART;TZID=America/Mexico_City:20261205T180000
 DTEND;TZID=America/Mexico_City:20261205T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4d2bca38e7c581e798d09b43@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nFestival gratuito de un día organi
@@ -1368,7 +1546,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Al diablo con la pastorela
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2ef737d3c2cb586806c168f9@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural José M
@@ -1391,7 +1569,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 El Cascanueces
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d29d40a3b3d66686df43d526@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nEl Cascanueces es el nu
@@ -1412,7 +1590,7 @@ BEGIN:VEVENT
 SUMMARY:El Cumple del G
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d3184e6d3565bc97e046a61a@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nUna fiesta de cumpleaños gratuita en Salas Ro
@@ -1429,7 +1607,7 @@ BEGIN:VEVENT
 SUMMARY:El Invencible Verano de Liliana
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:005b9e9475f745cf29b57437@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $45 – $700\n\nLiliana Rivera Garza fue 
@@ -1447,7 +1625,7 @@ BEGIN:VEVENT
 SUMMARY:El viejo y el mar
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ab76ccabd836fb62aa1b88f4@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $500\n\nEsta adaptación escénica lleva 
@@ -1461,10 +1639,30 @@ TRANSP:TRANSPARENT
 URL:https://www.cdmx365.com/es/evento/el-viejo-y-el-mar-2026-11-21
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Inauguración: Es la sombra del agua
+DTSTART;TZID=America/Mexico_City:20261205T190000
+DTEND;TZID=America/Mexico_City:20261205T235900
+DTSTAMP:20261205T203951Z
+UID:a0f6f794e616c15e957aeb65@cdmx-social-calendar
+CATEGORIES:Museos y Exposiciones
+DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nCasa Jaime Sabines
+  | Miércoles 26 de agosto\, 2026 | 19 horas Inauguración: Es la sombra d
+ el agua. Exposición en homenaje a Jaime Sabines. **Fechas: agosto - dicie
+ mbre 2026. En colaboración con el Centro Cultural San Ángel. Entrada lib
+ re | Público General. Noche de Museos CarteleraCdMx\n\nSource: tianguis-c
+ dmx\n\nhttps://www.tianguis.net/cartelera/39968
+LOCATION:Casa Jaime Sabines\, Av. Revolución 1747 \, San Ángel\, Álvaro
+  Obregón\, C.P. 01000\, Cuidad de México\, Ciudad de México\, CDMX\, M
+ éxico
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/39968
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Le Quattro Stagioni (Las 4 Estaciones)
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0b720ed6d277e5c994c80159@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $450 – $600\n\nCamerata Opus 1
@@ -1483,7 +1681,7 @@ BEGIN:VEVENT
 SUMMARY:Nunca He Estado en Dublín
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:026230a62cb9caef304fc404@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $375 – $750\n\nCompañía Ajedrez Escé
@@ -1502,7 +1700,7 @@ SUMMARY:OFUNAM 90 años | Novena sinfonía de Beethoven | Tercera temporad
  a 2026 | Charla previa
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T193000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:dfe9925fc3ed8c78e42df806@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -1519,7 +1717,7 @@ BEGIN:VEVENT
 SUMMARY:Voluntariado con Adultos Mayores y Niños
 DTSTART;TZID=America/Mexico_City:20261205T190000
 DTEND;TZID=America/Mexico_City:20261205T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a5498d94c0d6675b24e3e9e4@cdmx-social-calendar
 CATEGORIES:Experiencias
 DESCRIPTION:Experiencias\n\nHuellas Volunteering organiza sesiones estruct
@@ -1538,7 +1736,7 @@ BEGIN:VEVENT
 SUMMARY:Concierto navideño Radio Centro en Auditorio Nacional
 DTSTART;TZID=America/Mexico_City:20261205T193000
 DTEND;TZID=America/Mexico_City:20261205T213000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ad181e353daa41c0a00547a3@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nLa décima edición del concierto n
@@ -1556,7 +1754,7 @@ BEGIN:VEVENT
 SUMMARY:90 Aniversario de la OFUNAM: Novena Sinfonía de Beethoven
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c0798e1cc8ed574e01ea70f8@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $300 – $500\n\nLa Orquesta Fil
@@ -1575,7 +1773,7 @@ BEGIN:VEVENT
 SUMMARY:Banda Machos en Concierto
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:94b613e584278719c6b102bd@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nBanda Machos traen su sonido sinalo
@@ -1592,7 +1790,7 @@ BEGIN:VEVENT
 SUMMARY:BravaMágica
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ce84320882044647208fc32d@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $150 – $650\n\nRubimente prese
@@ -1609,7 +1807,7 @@ BEGIN:VEVENT
 SUMMARY:Caifanes en Palacio de los Deportes
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1c487663a14bad1b0d3a9fc1@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nCaifanes regresan al Palacio de los
@@ -1626,7 +1824,7 @@ BEGIN:VEVENT
 SUMMARY:Candlelight: Mozart vs Beethoven\, Chapultepec
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e40b460f3068800c872fdde3@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nAdmission: $1\,110\n\nUn cuarteto d
@@ -1645,7 +1843,7 @@ BEGIN:VEVENT
 SUMMARY:El Cascanueces en Teatro Metropólitan
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c0b2d3f93d4af31874b7511c@cdmx-social-calendar
 CATEGORIES:Danza
 DESCRIPTION:Danza\n\nEl World Ballet Tour de Viktor Ishchuk presenta el cl
@@ -1662,7 +1860,7 @@ BEGIN:VEVENT
 SUMMARY:El Cascanueces: Una Navidad Mexicana en Teatro de la Ciudad
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8eb567fb9193d42cced23f21@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nEsta producción reimagina el ballet de Tchaikovsky 
@@ -1680,7 +1878,7 @@ BEGIN:VEVENT
 SUMMARY:El Cisne Negro en Castillo de Chapultepec
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:3f452f8a2597f20d38f7a27b@cdmx-social-calendar
 CATEGORIES:Danza
 DESCRIPTION:Danza\n\nLa Infinita Compañía presenta una versión contempo
@@ -1697,7 +1895,7 @@ BEGIN:VEVENT
 SUMMARY:Homeless / Mala Mente / Lips / Nights Crawly
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d99d34e6f07f9ffc696c3b5e@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $100\n\nNúcleo presenta una car
@@ -1716,7 +1914,7 @@ SUMMARY:OFUNAM 90 años | Novena sinfonía de Beethoven | Tercera temporad
  a 2026
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8f5e3e115369b0cf10afcc2d@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -1733,7 +1931,7 @@ BEGIN:VEVENT
 SUMMARY:Padre Guilherme en Concierto
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:069414b9a07f8120a6413ccd@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nAdmission: $748 – $2\,013\n\nPadr
@@ -1751,7 +1949,7 @@ BEGIN:VEVENT
 SUMMARY:Teoría Butterfly
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5d74538d44c3e57e33b974e2@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nTeoría Butterfly es un monólogo ejecutado por una 
@@ -1768,7 +1966,7 @@ BEGIN:VEVENT
 SUMMARY:Una Larga Cena de Navidad de Thornton Wilder
 DTSTART;TZID=America/Mexico_City:20261205T200000
 DTEND;TZID=America/Mexico_City:20261205T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:6232f7ac4d420f6517b59642@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $400\n\nLa obra de Thornton Wilder de 193
@@ -1786,7 +1984,7 @@ BEGIN:VEVENT
 SUMMARY:20 Años Después…Hoy No Me Puedo Levantar
 DTSTART;TZID=America/Mexico_City:20261205T203000
 DTEND;TZID=America/Mexico_City:20261205T223000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:923018c0f516a83558814365@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nEl musical que convocó a casi medio millón de pers
@@ -1804,7 +2002,7 @@ BEGIN:VEVENT
 SUMMARY:La Esfinge en Concierto
 DTSTART;TZID=America/Mexico_City:20261205T203000
 DTEND;TZID=America/Mexico_City:20261205T223000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e60a281bf570761158a188cf@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nLa Esfinge llega con su sonido rock
@@ -1821,7 +2019,7 @@ BEGIN:VEVENT
 SUMMARY:La Muerte de un Viajante
 DTSTART;TZID=America/Mexico_City:20261205T203000
 DTEND;TZID=America/Mexico_City:20261205T223000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:113a56326231cdda5eeab9bc@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nLa obra maestra de Arthur Miller sobre el sueño ame
@@ -1838,7 +2036,7 @@ BEGIN:VEVENT
 SUMMARY:Bronco: El Gran Baile en Arena CDMX
 DTSTART;TZID=America/Mexico_City:20261205T210000
 DTEND;TZID=America/Mexico_City:20261205T230000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1852c5611ead2ed3ad3a55f2@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nAdmission: $565 – $2\,887\n\nBron
@@ -1856,7 +2054,7 @@ BEGIN:VEVENT
 SUMMARY:Jesús\, María y José José
 DTSTART;TZID=America/Mexico_City:20261205T210000
 DTEND;TZID=America/Mexico_City:20261205T230000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5c179cf44b37d1c61f6261fc@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $500\n\n¿Qué pasaría si el Salvador de
@@ -1873,7 +2071,7 @@ BEGIN:VEVENT
 SUMMARY:Kika Edgar Corazón Roto Tour en Lunario
 DTSTART;TZID=America/Mexico_City:20261205T210000
 DTEND;TZID=America/Mexico_City:20261205T230000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:69b4a02d48002f64cf87549c@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nKika Edgar regresa al Lunario con s
@@ -1892,7 +2090,7 @@ BEGIN:VEVENT
 SUMMARY:Platanito Un Tostón de Risas
 DTSTART;TZID=America/Mexico_City:20261205T210000
 DTEND;TZID=America/Mexico_City:20261205T230000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8519de24944243609e746886@cdmx-social-calendar
 CATEGORIES:Comedia
 DESCRIPTION:Comedia\n\nPlatanito llega al Foro Red Access con 50 años de 
@@ -1909,7 +2107,7 @@ BEGIN:VEVENT
 SUMMARY:Kalimba 'Christmas Soul'
 DTSTART;TZID=America/Mexico_City:20261205T213000
 DTEND;TZID=America/Mexico_City:20261205T233000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d4e07f9555f3646d9ed181ea@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nKalimba regresa a La Maraka con su residenc
@@ -1925,7 +2123,7 @@ BEGIN:VEVENT
 SUMMARY:DJ Pee.Wee (Anderson .Paak)
 DTSTART;TZID=America/Mexico_City:20261205T220000
 DTEND;TZID=America/Mexico_City:20261206T000000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5afd193be7244626309a75f2@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAnderson .Paak trae su alter ego DJ Pee.Wee a 
@@ -1941,7 +2139,7 @@ BEGIN:VEVENT
 SUMMARY:LE TWINS 11 Years All Night Long with Special Guest
 DTSTART;TZID=America/Mexico_City:20261205T220000
 DTEND;TZID=America/Mexico_City:20261206T000000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a17cd40d8c6d005c2b5202a1@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $250 – $500\n\nLE TWINS celebra 1
@@ -1959,7 +2157,7 @@ BEGIN:VEVENT
 SUMMARY:Matador
 DTSTART;TZID=America/Mexico_City:20261205T220000
 DTEND;TZID=America/Mexico_City:20261206T000000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b3de9024a38236b59f81c81a@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nMatador encabeza tres noches en Loo Loo en la 
@@ -1975,7 +2173,7 @@ BEGIN:VEVENT
 SUMMARY:Norman H.
 DTSTART;TZID=America/Mexico_City:20261205T220000
 DTEND;TZID=America/Mexico_City:20261206T000000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c2064260763ea571a179d207@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nNorman H. encabeza la noche en Bardo Speakeasy
@@ -1991,7 +2189,7 @@ BEGIN:VEVENT
 SUMMARY:Panic Room x Brutal MX: Posada
 DTSTART;TZID=America/Mexico_City:20261205T220000
 DTEND;TZID=America/Mexico_City:20261206T000000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c607628cb12890b2077c45bb@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $280 – $336\n\nPanic Room cierra 
@@ -2010,7 +2208,7 @@ BEGIN:VEVENT
 SUMMARY:THE BLVCK Sessions
 DTSTART;TZID=America/Mexico_City:20261205T220000
 DTEND;TZID=America/Mexico_City:20261206T000000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:342f279170e5a8837610e0eb@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nTHE BLVCK Sessions trae a Itzae\, Nacho DJ\, O
@@ -2026,7 +2224,7 @@ BEGIN:VEVENT
 SUMMARY:Yuksek (FR)\, Nucasa (PL)\, Alatriste B2B Violet Dny
 DTSTART;TZID=America/Mexico_City:20261205T220000
 DTEND;TZID=America/Mexico_City:20261206T000000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:bda3010231000730dd2c0414@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $300 – $700\n\nEl productor franc
@@ -2044,7 +2242,7 @@ BEGIN:VEVENT
 SUMMARY:Cabaret Lunario Presenta: Jorge Muñiz con la Gente Que Me Gusta
 DTSTART;TZID=America/Mexico_City:20261205T223000
 DTEND;TZID=America/Mexico_City:20261206T003000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8516d94f5967daee421c8dd0@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nJorge Muñiz encabeza la serie Cabaret Luna
@@ -2063,7 +2261,7 @@ BEGIN:VEVENT
 SUMMARY:EELF Presents CDMX: Target Demographic\, Pijus\, DJ Windows 7
 DTSTART;TZID=America/Mexico_City:20261205T230000
 DTEND;TZID=America/Mexico_City:20261206T010000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a96a4925a110ad4ae5c8e976@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $374\n\nEELF trae su familia itiner
@@ -2082,7 +2280,7 @@ BEGIN:VEVENT
 SUMMARY:livwutang + VALERIANA + Julia Toporek
 DTSTART;TZID=America/Mexico_City:20261205T230000
 DTEND;TZID=America/Mexico_City:20261206T010000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b40a22648f2339eaaf683444@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $231 – $346\n\nlivwutang\, VALERI
@@ -2100,7 +2298,7 @@ BEGIN:VEVENT
 SUMMARY:Scorpio Music X Nueve Cero Nueve
 DTSTART;TZID=America/Mexico_City:20261205T230000
 DTEND;TZID=America/Mexico_City:20261206T010000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1d67f9ebbb74daccd18c33ba@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $462\n\nScorpio Music llega a nueve
@@ -2119,7 +2317,7 @@ BEGIN:VEVENT
 SUMMARY:Techno Museum
 DTSTART;TZID=America/Mexico_City:20261205T230000
 DTEND;TZID=America/Mexico_City:20261206T010000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4498b66ea75d129389af806a@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $113 – $281\n\nTechno Museum lleg
@@ -2136,7 +2334,7 @@ BEGIN:VEVENT
 SUMMARY:Yu Yu Cine Club: NAAFI takeover con DJ Gigola
 DTSTART;TZID=America/Mexico_City:20261205T230000
 DTEND;TZID=America/Mexico_City:20261206T010000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:bb77e1390083fc23f839ce98@cdmx-social-calendar
 CATEGORIES:Antros y DJs
 DESCRIPTION:Antros y DJs\n\nAdmission: $375 – $429\n\nNAAFI\, el sello y
@@ -2154,7 +2352,7 @@ BEGIN:VEVENT
 SUMMARY:Intuitum en vivo: Museo Nacional de la Acuarela
 DTSTART;TZID=America/Mexico_City:20261206T003000
 DTEND;TZID=America/Mexico_City:20261206T023000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:173bf631b2e7c7cca9d12999@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $290\n\nIntuitum presenta un pro
@@ -2173,7 +2371,7 @@ BEGIN:VEVENT
 SUMMARY:Tianguis de San Felipe de Jesús
 DTSTART;TZID=America/Mexico_City:20261206T080000
 DTEND;TZID=America/Mexico_City:20261206T100000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:fbca04f92bc84fbe03313e86@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nDicen que es el tianguis más grande de 
@@ -2192,7 +2390,7 @@ BEGIN:VEVENT
 SUMMARY:Mercado Alternativo de Tlalpan: domingos en el bosque
 DTSTART;TZID=America/Mexico_City:20261206T090000
 DTEND;TZID=America/Mexico_City:20261206T110000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:f5ccb634bd746e5c6ba47f86@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nCada domingo\, unos 50 productores\, pan
@@ -2210,7 +2408,7 @@ BEGIN:VEVENT
 SUMMARY:Mercado Alternativo de Xochimilco: mercado dominical
 DTSTART;TZID=America/Mexico_City:20261206T090000
 DTEND;TZID=America/Mexico_City:20261206T110000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:58ae42b009f86f79ad9207ac@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nCada domingo\, productores de las chinam
@@ -2229,7 +2427,7 @@ BEGIN:VEVENT
 SUMMARY:Mercado de antigüedades de La Lagunilla
 DTSTART;TZID=America/Mexico_City:20261206T090000
 DTEND;TZID=America/Mexico_City:20261206T110000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a03bd3edd5d56b909293761d@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nCada domingo\, las calles alrededor de C
@@ -2248,7 +2446,7 @@ BEGIN:VEVENT
 SUMMARY:Mercado El 100: productores locales los domingos
 DTSTART;TZID=America/Mexico_City:20261206T090000
 DTEND;TZID=America/Mexico_City:20261206T110000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:481624e58bfd08b8145df1ea@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nEl primer mercado de productores de la c
@@ -2267,7 +2465,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 ¡Taller de Yoga!
 DTSTART;TZID=America/Mexico_City:20261206T090000
 DTEND;TZID=America/Mexico_City:20261206T110000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ef60f533743532422a159293@cdmx-social-calendar
 CATEGORIES:Community event
 DESCRIPTION:Community event\n\nAdmission: FREE\n\nCentro Cultural José Ma
@@ -2288,7 +2486,7 @@ BEGIN:VEVENT
 SUMMARY:Jardín del Arte Sullivan: arte al aire libre los domingos
 DTSTART;TZID=America/Mexico_City:20261206T100000
 DTEND;TZID=America/Mexico_City:20261206T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:9bcaf7de5de97293f9e2865c@cdmx-social-calendar
 CATEGORIES:Mercados y Bazares
 DESCRIPTION:Mercados y Bazares\n\nCada domingo\, cientos de pintores\, esc
@@ -2307,7 +2505,7 @@ BEGIN:VEVENT
 SUMMARY:La rebelión de las órbitas celestes 3
 DTSTART;TZID=America/Mexico_City:20261206T110000
 DTEND;TZID=America/Mexico_City:20261206T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c4bfcbef05b666de39ba4cc5@cdmx-social-calendar
 CATEGORIES:Especiales
 DESCRIPTION:Especiales\n\nEvent details and admission information are avai
@@ -2323,7 +2521,7 @@ BEGIN:VEVENT
 SUMMARY:90 Aniversario de la OFUNAM: Novena Sinfonía de Beethoven
 DTSTART;TZID=America/Mexico_City:20261206T120000
 DTEND;TZID=America/Mexico_City:20261206T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:bbff57bf8979c60dcf89e8fe@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $300 – $500\n\nLa Orquesta Fil
@@ -2342,7 +2540,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Camino Polar
 DTSTART;TZID=America/Mexico_City:20261206T120000
 DTEND;TZID=America/Mexico_City:20261206T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:9e05567175e0a4a6e535e8c6@cdmx-social-calendar
 CATEGORIES:Infantiles
 DESCRIPTION:Infantiles\n\nAdmission: FREE\n\nCentro Cultural José Martí 
@@ -2365,7 +2563,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Eco-picnic Chaneques del Bosque en Aragon
 DTSTART;TZID=America/Mexico_City:20261206T120000
 DTEND;TZID=America/Mexico_City:20261206T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:847c01724df6914060e65d9b@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nProyecto ambiental que 
@@ -2386,7 +2584,7 @@ SUMMARY:OFUNAM 90 años | Novena sinfonía de Beethoven | Tercera temporad
  a 2026
 DTSTART;TZID=America/Mexico_City:20261206T120000
 DTEND;TZID=America/Mexico_City:20261206T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:f013da2aefb4bd39fd4a7df7@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -2403,7 +2601,7 @@ BEGIN:VEVENT
 SUMMARY:Orquesta de Instrumentos Autóctonos y Nuevas Tecnologías | Puma
 DTSTART;TZID=America/Mexico_City:20261206T120000
 DTEND;TZID=America/Mexico_City:20261206T134500
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:cdb2a9f144ee7afc586b9d8c@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -2420,7 +2618,7 @@ BEGIN:VEVENT
 SUMMARY:Sonidos Milenarios de América: Orquesta OIANT
 DTSTART;TZID=America/Mexico_City:20261206T120000
 DTEND;TZID=America/Mexico_City:20261206T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a159f79ff0654ef9dbe5f0e4@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $100\n\nLa Orquesta de Instrumen
@@ -2439,7 +2637,7 @@ BEGIN:VEVENT
 SUMMARY:Orquesta Sinfónica Nacional en Bellas Artes
 DTSTART;TZID=America/Mexico_City:20261206T121500
 DTEND;TZID=America/Mexico_City:20261206T141500
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:78dc0aeb8110d111ce296793@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nLa Orquesta Sinfónica Nacional pre
@@ -2458,7 +2656,7 @@ BEGIN:VEVENT
 SUMMARY:Club silencio\, teatro inmersivo
 DTSTART;TZID=America/Mexico_City:20261206T130000
 DTEND;TZID=America/Mexico_City:20261206T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e1a2bfb563294c753ece4501@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nClub silencio es una obra de teatro inmersivo gratui
@@ -2476,7 +2674,7 @@ BEGIN:VEVENT
 SUMMARY:Lágrimas de Agua Dulce
 DTSTART;TZID=America/Mexico_City:20261206T130000
 DTEND;TZID=America/Mexico_City:20261206T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2c4aa13e70d4a4329f08ea7e@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $248\n\nChac Bolay presenta esta fábula 
@@ -2494,7 +2692,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Mujeres y poder en Mesoamérica
 DTSTART;TZID=America/Mexico_City:20261206T130000
 DTEND;TZID=America/Mexico_City:20261206T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c0ce03b2853a8f14ca0aafb5@cdmx-social-calendar
 CATEGORIES:Recorridos
 DESCRIPTION:Recorridos\n\nAdmission: FREE\n\nSalón de Cabildos | Domingo 
@@ -2516,7 +2714,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Visita teatralizada La Condesa en su Palacio
 DTSTART;TZID=America/Mexico_City:20261206T130000
 DTEND;TZID=America/Mexico_City:20261206T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0639a3d5952d598970829e20@cdmx-social-calendar
 CATEGORIES:Recorridos
 DESCRIPTION:Recorridos\n\nAdmission: FREE\n\nMuseo de la Ciudad de México
@@ -2539,7 +2737,7 @@ BEGIN:VEVENT
 SUMMARY:Un Reencuentro con la Navidad
 DTSTART;TZID=America/Mexico_City:20261206T133000
 DTEND;TZID=America/Mexico_City:20261206T153000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8ce9a0615eca421138d0e1a9@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $400 – $450\n\nEste musical sigue a Die
@@ -2558,7 +2756,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Bailes por la Paz
 DTSTART;TZID=America/Mexico_City:20261206T140000
 DTEND;TZID=America/Mexico_City:20261206T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ecd2b13381dc9541df5274a3@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nPlaza La Corregidor
@@ -2577,7 +2775,7 @@ SUMMARY:🆓 Cuentos fuera de este mundo | Narración oral con Kevin Galea
  na | Alas y Raíces
 DTSTART;TZID=America/Mexico_City:20261206T140000
 DTEND;TZID=America/Mexico_City:20261206T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ff272672bb9818800dab566b@cdmx-social-calendar
 CATEGORIES:Eventos literarios
 DESCRIPTION:Eventos literarios\n\nAdmission: FREE\n\nMuseo Yancuic | Sába
@@ -2594,10 +2792,31 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42640
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Sirenas Fest : Taller de voz y autoestima
+DTSTART;TZID=America/Mexico_City:20261206T140000
+DTEND;TZID=America/Mexico_City:20261206T160000
+DTSTAMP:20261205T203951Z
+UID:d394551800a241927786670b@cdmx-social-calendar
+CATEGORIES:Cursos y Talleres
+DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUTOPÍA Mixiuhca 20 y 
+ 22 de noviembre | 2\, 4\, 6\, 9\, 11\, 13 de diciembre\, 2026 Miércoles: 
+ 14:30 a 16 horas Viernes: 15:30 a 18:30 horas Domingos: 14:30 a 17 horas D
+ escubre el poder de tu voz para convencer\, seducir y poner límites. Desc
+ ubre el canto como un medio de expresión de tus emociones. Taller dirigid
+ o a mujeres en la escena musical. CarteleraCdMx CarteleraComunitaria\n\nSo
+ urce: tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/42565
+LOCATION:UTOPÍA Mixiuhca\, Viaducto Río de la Piedad 6 \, Granjas Méxic
+ o\, Iztacalco\, C.P. 08400\, Cuidad de México\, Ciudad de México\, CDMX
+ \, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42565
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Fenómeno Fuzz + Savánala
 DTSTART;TZID=America/Mexico_City:20261206T150000
 DTEND;TZID=America/Mexico_City:20261206T170000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a7bbba9bdb2c1b68bf52bd42@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nMuseo Yancuic | Dom
@@ -2619,7 +2838,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Santa vs el Grinch
 DTSTART;TZID=America/Mexico_City:20261206T150000
 DTEND;TZID=America/Mexico_City:20261206T170000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5e1e7b661d2b001ec657daf4@cdmx-social-calendar
 CATEGORIES:Infantiles
 DESCRIPTION:Infantiles\n\nAdmission: FREE\n\nCentro Cultural José Martí 
@@ -2643,7 +2862,7 @@ SUMMARY:🆓 Habitar-Nos Cuerpo\, plantas y emociones: prácticas para el
  autocuidado
 DTSTART;TZID=America/Mexico_City:20261206T160000
 DTEND;TZID=America/Mexico_City:20261206T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ccc82db14e114b81539c6118@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUTOPÍA Teotongo | Pas
@@ -2664,7 +2883,7 @@ BEGIN:VEVENT
 SUMMARY:OJUEM | Tercera Temporada 2026 | Programa 4 | Charla previa
 DTSTART;TZID=America/Mexico_City:20261206T161500
 DTEND;TZID=America/Mexico_City:20261206T164500
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5ab6abc2f4f3b3d69e79bc0c@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -2682,7 +2901,7 @@ SUMMARY:Coordinación Nacional de Música y Ópera Tercera Gala Concertist
  as
 DTSTART;TZID=America/Mexico_City:20261206T170000
 DTEND;TZID=America/Mexico_City:20261206T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2b2cc341a7dbddad3539a60b@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nLa Coordinación Nacional de Músic
@@ -2702,7 +2921,7 @@ SUMMARY:OJUEM | Jon Gustely\, corno - Enrique Guzmán\, tenor | Tercera Te
  mporada 2026 | Programa 4
 DTSTART;TZID=America/Mexico_City:20261206T170000
 DTEND;TZID=America/Mexico_City:20261206T183000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:922d7710693f684c35ca3298@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -2719,7 +2938,7 @@ BEGIN:VEVENT
 SUMMARY:OJUEM: Mozart y Britten con Jon Gustely y Enrique Guzmán
 DTSTART;TZID=America/Mexico_City:20261206T170000
 DTEND;TZID=America/Mexico_City:20261206T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4a3981a5a49298c0f0b1af1e@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $50\n\nLa OJUEM presenta un prog
@@ -2738,7 +2957,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Teatro: ¡Agua\, perros y otros milagros en Topilejo!
 DTSTART;TZID=America/Mexico_City:20261206T170000
 DTEND;TZID=America/Mexico_City:20261206T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0aace6e7f500976d775bf630@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nUTOPÍA Centli Topilejo
@@ -2760,7 +2979,7 @@ BEGIN:VEVENT
 SUMMARY:El Cuarto Rey Mago Temporada XIX Estreno
 DTSTART;TZID=America/Mexico_City:20261206T170100
 DTEND;TZID=America/Mexico_City:20261206T190100
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5ca0dbeb526ddc845dd38ef0@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $550\n\nEsta producción familiar cuenta 
@@ -2779,7 +2998,7 @@ BEGIN:VEVENT
 SUMMARY:El Último Round
 DTSTART;TZID=America/Mexico_City:20261206T180000
 DTEND;TZID=America/Mexico_City:20261206T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:50a391830918086aac680975@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $350\n\nUn solo actor da vida a todos los
@@ -2795,7 +3014,7 @@ BEGIN:VEVENT
 SUMMARY:Insulini y Los Espantasuegras en Lunario
 DTSTART;TZID=America/Mexico_City:20261206T180000
 DTEND;TZID=America/Mexico_City:20261206T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:53a94a8a5dc71f8b37a77fc4@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nInsulini y Los Espantasuegras lleva
@@ -2814,7 +3033,7 @@ BEGIN:VEVENT
 SUMMARY:Jesse & Joy en Auditorio Nacional
 DTSTART;TZID=America/Mexico_City:20261206T180000
 DTEND;TZID=America/Mexico_City:20261206T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:6c90a7173ef92a608b22d12e@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nJesse & Joy\, el dúo mexicano-esta
@@ -2830,7 +3049,7 @@ BEGIN:VEVENT
 SUMMARY:Navidad nuestra | Programa Coral Universitario | Música vocal
 DTSTART;TZID=America/Mexico_City:20261206T180000
 DTEND;TZID=America/Mexico_City:20261206T193000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:90a598b9d34923fcc452379a@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -2845,7 +3064,7 @@ BEGIN:VEVENT
 SUMMARY:Navidad Nuestra: Programa Coral Universitario
 DTSTART;TZID=America/Mexico_City:20261206T180000
 DTEND;TZID=America/Mexico_City:20261206T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:73305ad802fe65516f2660d3@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $50\n\nEl Programa Coral Univers
@@ -2864,7 +3083,7 @@ BEGIN:VEVENT
 SUMMARY:Poemáticas
 DTSTART;TZID=America/Mexico_City:20261206T180000
 DTEND;TZID=America/Mexico_City:20261206T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:3c80c55ff0b462d74bfbed05@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nAdmission: $125 – $250\n\nDos mujeres se enfrentan
@@ -2882,7 +3101,7 @@ BEGIN:VEVENT
 SUMMARY:Soy Luna: El Último Tour en Arena CDMX
 DTSTART;TZID=America/Mexico_City:20261206T183000
 DTEND;TZID=America/Mexico_City:20261206T203000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:54f54dd59b2dc92e3c6fc8e7@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nAdmission: $753 – $4\,075\n\nKaro
@@ -2900,7 +3119,7 @@ BEGIN:VEVENT
 SUMMARY:Agosto: Condado de Osage
 DTSTART;TZID=America/Mexico_City:20261206T190000
 DTEND;TZID=America/Mexico_City:20261206T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a6b595ce3f7df34d415517eb@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nLa tragicomedia familiar ganadora del Pulitzer de Tr
@@ -2917,7 +3136,7 @@ BEGIN:VEVENT
 SUMMARY:Ángeles en América parte I\, El milenio se aproxima
 DTSTART;TZID=America/Mexico_City:20261206T190000
 DTEND;TZID=America/Mexico_City:20261206T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1bb13a66da2e19baf3afd866@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nEl drama ganador del Premio Pulitzer de Tony Kushner
@@ -2935,7 +3154,7 @@ BEGIN:VEVENT
 SUMMARY:Carlos Mosco
 DTSTART;TZID=America/Mexico_City:20261206T200000
 DTEND;TZID=America/Mexico_City:20261206T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:7aa14c721ac4600bf677e55b@cdmx-social-calendar
 CATEGORIES:Comedia
 DESCRIPTION:Comedia\n\nAdmission: $150\n\nShow de stand-up con Carlos Mosc
@@ -2952,7 +3171,7 @@ BEGIN:VEVENT
 SUMMARY:Nocturno
 DTSTART;TZID=America/Mexico_City:20261206T200000
 DTEND;TZID=America/Mexico_City:20261206T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:38d2d0ece1d0ce2bb3bd184a@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nUn hombre huye tras cometer un homicidio imprudencia
@@ -2969,7 +3188,7 @@ BEGIN:VEVENT
 SUMMARY:pablopablo
 DTSTART;TZID=America/Mexico_City:20261206T200000
 DTEND;TZID=America/Mexico_City:20261206T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8549690c0bd53efa7d7faea4@cdmx-social-calendar
 CATEGORIES:Música en Vivo
 DESCRIPTION:Música en Vivo\n\nAdmission: $580 – $1\,480\n\nGanador de c
@@ -2986,7 +3205,7 @@ BEGIN:VEVENT
 SUMMARY:Yuki Chiba First North America Headline Tour
 DTSTART;TZID=America/Mexico_City:20261206T200000
 DTEND;TZID=America/Mexico_City:20261206T220000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4b3057444eff35ebe5d5afde@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nYuki Chiba llega al Foro La Paz con
@@ -3004,7 +3223,7 @@ BEGIN:VEVENT
 SUMMARY:El Hijo
 DTSTART;TZID=America/Mexico_City:20261206T203000
 DTEND;TZID=America/Mexico_City:20261206T223000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:cc4e18a97387be946577a7e7@cdmx-social-calendar
 CATEGORIES:Teatro
 DESCRIPTION:Teatro\n\nNicolás sale de casa todas las mañanas con su moch
@@ -3020,7 +3239,7 @@ BEGIN:VEVENT
 SUMMARY:Candlelight: Tributo a Juan Luis Guerra
 DTSTART;TZID=America/Mexico_City:20261206T210000
 DTEND;TZID=America/Mexico_City:20261206T230000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:fee5fe9fef991b08a5a83425@cdmx-social-calendar
 CATEGORIES:Experiencias
 DESCRIPTION:Experiencias\n\nAdmission: $595 – $1\,320\n\nUn cuarteto de 
@@ -3036,16 +3255,57 @@ URL:https://www.cdmx365.com/es/evento/candlelight-tributo-a-juan-luis-guer
  ra
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Clase de pintura y dibujo
+DTSTART;TZID=America/Mexico_City:20261207T100000
+DTEND;TZID=America/Mexico_City:20261207T120000
+DTSTAMP:20261205T203951Z
+UID:638121ceda3d8d71c4f8c663@cdmx-social-calendar
+CATEGORIES:Cursos y Talleres
+DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nEn este curso aprender
+ as: Ejercicios de pulso Ejercicios de Luz y sombra Ejercicios de dibujando
+  con el lado derecho del cerebro. Ejercicios de teoría de color Dibujo li
+ bre con ejercicios de teoría del color y complementarios Ejercicios de in
+ tensidad y valores Dibujo libre con ejercicios de intensidad y valores Eje
+ rcicios de Composición a partir del libro sintaxis de la imagen de Donis.
+  A. Dondis Realización de proyecto personal&nbsp\; &nbsp\;Taller Gratuito
+  con materiales incluidos&nbsp\;\n\nSource: tianguis-cdmx\n\nhttps://www.t
+ ianguis.net/cartelera/38183
+LOCATION:Talleres Tonatiuh\, Calle 10  \, Tolteca\, Álvaro Obregón\, C.P
+ . 01150\, Cuidad de México\, Ciudad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/38183
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🆓 Clases de música para principiantes
+DTSTART;TZID=America/Mexico_City:20261207T100000
+DTEND;TZID=America/Mexico_City:20261207T120000
+DTSTAMP:20261205T203951Z
+UID:6a6176bf81d75b71d0d92879@cdmx-social-calendar
+CATEGORIES:Cursos y Talleres
+DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nClases de música tona
+ l enfocada en la aplicación a instrumento (guitarra\, piano\, melódica y
+  flauta dulce) a través de clases serializadas y personalizadas. El temar
+ io incluye la formación en teoría musical\, así como de ejercicios y t
+ écnica para cada instrumento.\n\nSource: tianguis-cdmx\n\nhttps://www.tia
+ nguis.net/cartelera/35393
+LOCATION:Talleres Tonatiuh\, Calle 10  \, Tolteca\, Álvaro Obregón\, C.P
+ . 01150\, Cuidad de México\, Ciudad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/35393
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Taller de intervención de prendas.
 DTSTART;TZID=America/Mexico_City:20261207T100000
 DTEND;TZID=America/Mexico_City:20261207T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:bff270fece85f8f973ad84df@cdmx-social-calendar
-CATEGORIES:Community event
-DESCRIPTION:Community event\n\nAdmission: FREE\n\nAprende técnicas de cos
- tura e intervención textil\, crea una narrativa visual y dale una segunda
-  vida a tu ropa.&nbsp\;\n\nSource: tianguis-cdmx\n\nhttps://www.tianguis.n
- et/cartelera/40884
+CATEGORIES:Cursos y Talleres
+DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nAprende técnicas de c
+ ostura e intervención textil\, crea una narrativa visual y dale una segun
+ da vida a tu ropa.&nbsp\;\n\nSource: tianguis-cdmx\n\nhttps://www.tianguis
+ .net/cartelera/40884
 LOCATION:Centro de desarrollo comunitario “El jaguey”\, Cerrada Santo 
  Tomás  \, El Jagüey\, Azcapotzalco\, C.P. 02519\, Cuidad de México\, Ci
  udad de México\, CDMX\, México
@@ -3057,7 +3317,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Clases de modelado de barro
 DTSTART;TZID=America/Mexico_City:20261207T110000
 DTEND;TZID=America/Mexico_City:20261207T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ef45dda6e301d5cd860db1ed@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\ntécnicas básicas de 
@@ -3073,7 +3333,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Historias de mi barrio
 DTSTART;TZID=America/Mexico_City:20261207T160000
 DTEND;TZID=America/Mexico_City:20261207T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b3a004b9d41e15b28fc45048@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de relato sobre
@@ -3090,7 +3350,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Recuperación de la memoria histórica
 DTSTART;TZID=America/Mexico_City:20261207T160000
 DTEND;TZID=America/Mexico_City:20261207T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:de82135bef3ee0f9a7affb87@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de relato sobre
@@ -3107,7 +3367,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Se vende una mula
 DTSTART;TZID=America/Mexico_City:20261207T190000
 DTEND;TZID=America/Mexico_City:20261207T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:958139c57c4c1a6c0690f66e@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural José M
@@ -3129,7 +3389,7 @@ BEGIN:VEVENT
 SUMMARY:Concierto Techxturas Sonoras
 DTSTART;TZID=America/Mexico_City:20261207T200000
 DTEND;TZID=America/Mexico_City:20261207T210000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:39d33ac4c4aa9cbee1ecf598@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -3145,7 +3405,7 @@ BEGIN:VEVENT
 SUMMARY:Bruno Mars - The Romantic Tour en Estadio GNP Seguros
 DTSTART;TZID=America/Mexico_City:20261207T210000
 DTEND;TZID=America/Mexico_City:20261207T230000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:aaca8b3f30e4529200d45c48@cdmx-social-calendar
 CATEGORIES:Conciertos y Festivales
 DESCRIPTION:Conciertos y Festivales\n\nBruno Mars trae The Romantic Tour a
@@ -3164,7 +3424,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Clases de bateria
 DTSTART;TZID=America/Mexico_City:20261208T100000
 DTEND;TZID=America/Mexico_City:20261208T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0b427fc9c814de505d6b0d78@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de batería y p
@@ -3180,7 +3440,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Crochet básico
 DTSTART;TZID=America/Mexico_City:20261208T100000
 DTEND;TZID=America/Mexico_City:20261208T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:6d3fd779da8ca7305007cf61@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nEn este taller las y l
@@ -3197,14 +3457,14 @@ BEGIN:VEVENT
 SUMMARY:🆓 Dibujo al aire libre
 DTSTART;TZID=America/Mexico_City:20261208T100000
 DTEND;TZID=America/Mexico_City:20261208T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:513c79482a19b63e94ec227b@cdmx-social-calendar
-CATEGORIES:Community event
-DESCRIPTION:Community event\n\nAdmission: FREE\n\nEl taller está dedicado
-  a aprender técnicas básicas del dibujo y la acuarela teniendo como refe
- rencia el entorno del Parque de la Juventud\, las y los participantes apre
- nderán a capturar las texturas\, formas y colores en papel.\n\nSource: ti
- anguis-cdmx\n\nhttps://www.tianguis.net/cartelera/35315
+CATEGORIES:Cursos y Talleres
+DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nEl taller está dedica
+ do a aprender técnicas básicas del dibujo y la acuarela teniendo como re
+ ferencia el entorno del Parque de la Juventud\, las y los participantes ap
+ renderán a capturar las texturas\, formas y colores en papel.\n\nSource: 
+ tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/35315
 LOCATION:Talleres Tonatiuh\, Calle 10  \, Tolteca\, Álvaro Obregón\, C.P
  . 01150\, Cuidad de México\, Ciudad de México\, CDMX\, México
 STATUS:CONFIRMED
@@ -3215,7 +3475,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Tenis de Mesa
 DTSTART;TZID=America/Mexico_City:20261208T100000
 DTEND;TZID=America/Mexico_City:20261208T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c7abdfbdbdb304657757d5b7@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nPráctica deportiva y 
@@ -3230,10 +3490,30 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/35394
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Taller para adultos: Historias vivas
+DTSTART;TZID=America/Mexico_City:20261208T110000
+DTEND;TZID=America/Mexico_City:20261208T130000
+DTSTAMP:20261205T203951Z
+UID:dc716c3a60056cf6d4773c6b@cdmx-social-calendar
+CATEGORIES:Community event
+DESCRIPTION:Community event\n\nAdmission: FREE\n\nConsejo del Pueblo de Sa
+ n Mateo Tlaltenango | Cuajimalpa de Morelos Martes y viernes de septiembre
+  a diciembre\, 2026 | 11 a 13 horas Taller para adultos (20 años en adela
+ nte): Historias vivas: Un espacio de juego\, imaginación y creación cole
+ ctiva. CarteleraCdMx CarteleraComunitaria\n\nSource: tianguis-cdmx\n\nhttp
+ s://www.tianguis.net/cartelera/40494
+LOCATION:Centro Cívico Ejidal San Mateo Tlaltenango\, Mina 8 \, San Mateo
+  Tlaltenango\, Cuajimalpa de Morelos\, C.P. 05600\, Cuidad de México\, Ci
+ udad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/40494
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Taller: Expresión escénica y canto
 DTSTART;TZID=America/Mexico_City:20261208T140000
 DTEND;TZID=America/Mexico_City:20261208T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:711596813cff68d916074316@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nPrimer Callejón Temix
@@ -3253,7 +3533,7 @@ SUMMARY:🆓 Taller: Jugando a crear historias. Niñas y niños a partir d
  e 6 años
 DTSTART;TZID=America/Mexico_City:20261208T140000
 DTEND;TZID=America/Mexico_City:20261208T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:33e623f8446b69d5a7e49f03@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nMercado Jardín 23 de 
@@ -3273,7 +3553,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller para niñas y niños: Soma: Un territorio corporal
 DTSTART;TZID=America/Mexico_City:20261208T150000
 DTEND;TZID=America/Mexico_City:20261208T170000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c584942c7da5c6187c068116@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUtopía Cen Tlalli | L
@@ -3290,10 +3570,30 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/40496
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Taller para niños y niñas: Historias vivas
+DTSTART;TZID=America/Mexico_City:20261208T150000
+DTEND;TZID=America/Mexico_City:20261208T170000
+DTSTAMP:20261205T203951Z
+UID:66fa847edaa48652645a3fec@cdmx-social-calendar
+CATEGORIES:Cursos y Talleres
+DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nConsejo del Pueblo de 
+ San Mateo Tlaltenango | Cuajimalpa de Morelos Martes y viernes de septiemb
+ re a diciembre\, 2026 | 15 a 17 horas Taller para niños y niñas (6 a 19 
+ años): Historias vivas: Un espacio de juego\, imaginación y creación co
+ lectiva. CarteleraCdMx CarteleraComunitaria\n\nSource: tianguis-cdmx\n\nht
+ tps://www.tianguis.net/cartelera/40495
+LOCATION:Centro Cívico Ejidal San Mateo Tlaltenango\, Mina 8 \, San Mateo
+  Tlaltenango\, Cuajimalpa de Morelos\, C.P. 05600\, Cuidad de México\, Ci
+ udad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/40495
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Club de lectura y bebida
 DTSTART;TZID=America/Mexico_City:20261208T160000
 DTEND;TZID=America/Mexico_City:20261208T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:c8697983b6d0bd557076c4ce@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUn espacio para compar
@@ -3311,7 +3611,7 @@ SUMMARY:🆓 Habitar-Nos Palabra y movimiento: habitar el cuerpo desde la
  resistencia y el autocuidado
 DTSTART;TZID=America/Mexico_City:20261208T160000
 DTEND;TZID=America/Mexico_City:20261208T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2cefcb6a3509f5d5d419ce7b@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUTOPÍA Centlli Topile
@@ -3334,7 +3634,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Polirritmia y Exploración Sonora Corporal
 DTSTART;TZID=America/Mexico_City:20261208T160000
 DTEND;TZID=America/Mexico_City:20261208T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:bea651fcd272e2014a3e593f@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\n“Laboratorio de leng
@@ -3352,7 +3652,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller de baile “Corazón chintololo”
 DTSTART;TZID=America/Mexico_City:20261208T160000
 DTEND;TZID=America/Mexico_City:20261208T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:9352ca19ea6d072dd7b02376@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de baile “Cor
@@ -3368,7 +3668,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller de creación de cómics
 DTSTART;TZID=America/Mexico_City:20261208T160000
 DTEND;TZID=America/Mexico_City:20261208T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:f56ac70ed9e6b7ff079a816e@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de creación de
@@ -3384,7 +3684,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller: Jugando a crear historias. A partir de los 16 años
 DTSTART;TZID=America/Mexico_City:20261208T160000
 DTEND;TZID=America/Mexico_City:20261208T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4586bc94bedd1f55821bfca0@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nParque del Barrio | Sa
@@ -3403,7 +3703,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller de foto y video para redes sociales
 DTSTART;TZID=America/Mexico_City:20261208T170000
 DTEND;TZID=America/Mexico_City:20261208T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:9990ff707e10602771fbbf7a@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\n• Aprenderás a toma
@@ -3421,7 +3721,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller para jovenes y adultos. Soma: Un territorio corporal
 DTSTART;TZID=America/Mexico_City:20261208T170000
 DTEND;TZID=America/Mexico_City:20261208T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1555d72949f3f259533c3a2e@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUtopía Cen Tlalli | L
@@ -3441,7 +3741,7 @@ BEGIN:VEVENT
 SUMMARY:Esto no es un adiós
 DTSTART;TZID=America/Mexico_City:20261208T180000
 DTEND;TZID=America/Mexico_City:20261208T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2e0f59173df93c08d1cfb387@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -3457,7 +3757,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 María se Rebela... ¡Y la Diabla Desespera!
 DTSTART;TZID=America/Mexico_City:20261208T190000
 DTEND;TZID=America/Mexico_City:20261208T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e8f99e5d39a4fe927d8123e5@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural José M
@@ -3480,7 +3780,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Historias de mi barrio
 DTSTART;TZID=America/Mexico_City:20261209T100000
 DTEND;TZID=America/Mexico_City:20261209T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:f34a3380d2d9eb25d27f4667@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de relato sobre
@@ -3497,7 +3797,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Recuperación de le memoria histórica.
 DTSTART;TZID=America/Mexico_City:20261209T100000
 DTEND;TZID=America/Mexico_City:20261209T120000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:83ecf0c12d1bb44ff040efa0@cdmx-social-calendar
 CATEGORIES:Community event
 DESCRIPTION:Community event\n\nAdmission: FREE\n\nTaller de relato sobre l
@@ -3514,7 +3814,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller de creación de cómics.
 DTSTART;TZID=America/Mexico_City:20261209T113000
 DTEND;TZID=America/Mexico_City:20261209T133000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:76b97a1c5e5b6d219692637d@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de creación de
@@ -3531,7 +3831,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Doce maneras de afilarse los colmillos
 DTSTART;TZID=America/Mexico_City:20261209T120000
 DTEND;TZID=America/Mexico_City:20261209T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:4228bc9193036916e2049824@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nTeatro del Pueblo | Mi
@@ -3554,7 +3854,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Ludicalles
 DTSTART;TZID=America/Mexico_City:20261209T120000
 DTEND;TZID=America/Mexico_City:20261209T140000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:7e94aa893473e963f7da57ac@cdmx-social-calendar
 CATEGORIES:Infantiles
 DESCRIPTION:Infantiles\n\nAdmission: FREE\n\nExplanada al exterior del Dep
@@ -3576,7 +3876,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Diálogos Pensar futuros
 DTSTART;TZID=America/Mexico_City:20261209T130000
 DTEND;TZID=America/Mexico_City:20261209T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:0617c7d31c4e41242882bbc1@cdmx-social-calendar
 CATEGORIES:Museos y Exposiciones
 DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nEn el marco de la 
@@ -3600,7 +3900,7 @@ SUMMARY:🆓 Habitar-Nos Palabra y movimiento: habitar el cuerpo desde la
  resistencia y el autocuidado
 DTSTART;TZID=America/Mexico_City:20261209T140000
 DTEND;TZID=America/Mexico_City:20261209T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e1677346aeaccc4db7ebc459@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nUTOPÍA Azcapilli | Ex
@@ -3620,10 +3920,31 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42563
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 Taller: Procesos Constructivos. Niñas y niños a partir de 6
+  años
+DTSTART;TZID=America/Mexico_City:20261209T150000
+DTEND;TZID=America/Mexico_City:20261209T170000
+DTSTAMP:20261205T203951Z
+UID:9295830958d5e19fad5e897e@cdmx-social-calendar
+CATEGORIES:Cursos y Talleres
+DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nKiosco Tacuba | Miguel
+  Hidalgo Miércoles y jueves de septiembre a diciembre\, 2026 | 15 a 18 ho
+ ras Viernes de septiembre a diciembre\, 2026 | 14 a 16 horas Infancias: 6 
+ años en adelante. Taller de teatro para infancias que utiliza juegos\, cu
+ erpo\, voz e improvisación para explorar las historias y espacios de Tlac
+ opan. CarteleraCdMx CarteleraComunitaria\n\nSource: tianguis-cdmx\n\nhttps
+ ://www.tianguis.net/cartelera/40522
+LOCATION:Kiosco Tacuba\, Av. Aquiles Serdán 477 \, Tacuba\, Miguel Hidalg
+ o\, C.P. 11410\, Cuidad de México\, Ciudad de México\, CDMX\, México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/40522
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Clases de danza recreativa
 DTSTART;TZID=America/Mexico_City:20261209T160000
 DTEND;TZID=America/Mexico_City:20261209T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:d2a6ed03eedc8634b385918e@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nVen a divertirte y act
@@ -3636,10 +3957,44 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/40890
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 QUERIDA NAVIDAD CON POSTALES BORDADAS EN FARO ARAGÓN
+DTSTART;TZID=America/Mexico_City:20261209T160000
+DTEND;TZID=America/Mexico_City:20261209T180000
+DTSTAMP:20261205T203951Z
+UID:0685cd7e15c1f43249a1c983@cdmx-social-calendar
+CATEGORIES:Infantiles
+DESCRIPTION:Infantiles\n\nAdmission: FREE\n\nBordemos postales y cartas na
+ videñas para regalar a nuestros seres queridos. #CarteleraCdMx\n\nSource:
+  tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/42734
+LOCATION:FARO Aragón\, av. 517  \, San Juan de Aragón I Sección\, Gusta
+ vo A. Madero\, C.P. 07969\, Cuidad de México\, Ciudad de México\, CDMX\,
+  México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42734
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🆓 QUERIDO SANTA EN FARO ARAGÓN
+DTSTART;TZID=America/Mexico_City:20261209T160000
+DTEND;TZID=America/Mexico_City:20261209T180000
+DTSTAMP:20261205T203951Z
+UID:65e9b44bf0e03ed0d275d896@cdmx-social-calendar
+CATEGORIES:Infantiles
+DESCRIPTION:Infantiles\n\nAdmission: FREE\n\nEnviaremos nuestros deseos al
+  Polo Norte\, con papel de colores\, brillos y creatividad. #CarteleraCdMx
+ \n\nSource: tianguis-cdmx\n\nhttps://www.tianguis.net/cartelera/42735
+LOCATION:FARO Aragón\, av. 517  \, San Juan de Aragón I Sección\, Gusta
+ vo A. Madero\, C.P. 07969\, Cuidad de México\, Ciudad de México\, CDMX\,
+  México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42735
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Cierre de talleres Escenicos
 DTSTART;TZID=America/Mexico_City:20261209T170000
 DTEND;TZID=America/Mexico_City:20261209T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8941de6035fd880aa22da1c5@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural José M
@@ -3663,7 +4018,7 @@ SUMMARY:🆓 Proyectos: Reflejos en comunidad \, Máscaras y danza de Xant
  olo
 DTSTART;TZID=America/Mexico_City:20261209T170000
 DTEND;TZID=America/Mexico_City:20261209T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:6897aefaf33260f71f624ccd@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nFomentar nuestras r
@@ -3684,7 +4039,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Presentación de libro "Casa Roshell\, la historia"
 DTSTART;TZID=America/Mexico_City:20261209T180000
 DTEND;TZID=America/Mexico_City:20261209T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:5b89d964ab67a7968a91abfc@cdmx-social-calendar
 CATEGORIES:Eventos literarios
 DESCRIPTION:Eventos literarios\n\nAdmission: FREE\n\nMiércoles 09 de dici
@@ -3707,7 +4062,7 @@ BEGIN:VEVENT
 SUMMARY:Movimieno Estudiantil del 68: El derecho de resistencia
 DTSTART;TZID=America/Mexico_City:20261210T120000
 DTEND;TZID=America/Mexico_City:20261210T130000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e6c081779fd4dae793d4daf7@cdmx-social-calendar
 CATEGORIES:Especiales
 DESCRIPTION:Especiales\n\nEvent details and admission information are avai
@@ -3726,7 +4081,7 @@ SUMMARY:🆓 Habitar-Nos Palabra y movimiento: habitar el cuerpo desde la
  resistencia y el autocuidado
 DTSTART;TZID=America/Mexico_City:20261210T130000
 DTEND;TZID=America/Mexico_City:20261210T150000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:be1a8a454293ef1ae9365d33@cdmx-social-calendar
 CATEGORIES:Community event
 DESCRIPTION:Community event\n\nAdmission: FREE\n\nUTOPÍA México-Tenochti
@@ -3747,7 +4102,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Ludicalles
 DTSTART;TZID=America/Mexico_City:20261210T140000
 DTEND;TZID=America/Mexico_City:20261210T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:9fbbbea2428bf648b9ca2ab4@cdmx-social-calendar
 CATEGORIES:Infantiles
 DESCRIPTION:Infantiles\n\nAdmission: FREE\n\nKiosco Tacuba | Miguel Hidalg
@@ -3769,7 +4124,7 @@ SUMMARY:🆓 Cierre de exposición de Cerámica entramada: Diálogos\, col
  ectividad y materia
 DTSTART;TZID=America/Mexico_City:20261210T150000
 DTEND;TZID=America/Mexico_City:20261210T170000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:ec104ac0de1618edcf7eb2ff@cdmx-social-calendar
 CATEGORIES:Museos y Exposiciones
 DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nSábado 10 de dici
@@ -3793,7 +4148,7 @@ SUMMARY:🆓 Encuentro Sonoro\, música de Cámara en la Pira con el Cuart
  eto Huehuecóyotl
 DTSTART;TZID=America/Mexico_City:20261210T150000
 DTEND;TZID=America/Mexico_City:20261210T170000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:80e45ed1d5b5852fea7ef7b9@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nCentro Cultural La 
@@ -3811,10 +4166,33 @@ TRANSP:TRANSPARENT
 URL:https://www.tianguis.net/cartelera/42667
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🆓 CIERRE DE ÓPTICAS Y PROYECTOS 2026 - EXPO GRÁFICA
+DTSTART;TZID=America/Mexico_City:20261210T160000
+DTEND;TZID=America/Mexico_City:20261210T180000
+DTSTAMP:20261205T203951Z
+UID:395af8ff0ad39c457a7ac0c7@cdmx-social-calendar
+CATEGORIES:Museos y Exposiciones
+DESCRIPTION:Museos y Exposiciones\n\nAdmission: FREE\n\nEste 10 de diciemb
+ re\, a partir de las 16:00 h.\, el recinto abre sus puertas para un recorr
+ ido integral por las galerías\, mostrando el talento\, la creatividad y l
+ os procesos de aprendizaje colectivo desarrollados en los talleres del per
+ iodo. La programación reúne una amplia diversidad de lenguajes artístic
+ os y comunitarios: Creación plástica e infancias: Desde la mirada de los
+  más pequeños con el mural colectivo en papel kraft «Peces en el mar» 
+ (Brenda Itzel Carlón Pérez)\, hasta la riqueza de la\n\nSource: tianguis
+ -cdmx\n\nhttps://www.tianguis.net/cartelera/42737
+LOCATION:FARO Aragón\, av. 517  \, San Juan de Aragón I Sección\, Gusta
+ vo A. Madero\, C.P. 07969\, Cuidad de México\, Ciudad de México\, CDMX\,
+  México
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+URL:https://www.tianguis.net/cartelera/42737
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🆓 Eternxs
 DTSTART;TZID=America/Mexico_City:20261210T160000
 DTEND;TZID=America/Mexico_City:20261210T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:a5b25b4a0ab280f7c8b0714d@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nJueves 10 de diciembre
@@ -3836,7 +4214,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Polirritmia y Exploración Sonora Corporal
 DTSTART;TZID=America/Mexico_City:20261210T160000
 DTEND;TZID=America/Mexico_City:20261210T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:e458731465226262d25de8ae@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\n“Laboratorio de leng
@@ -3854,7 +4232,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller "Escribir el territorio: una cartografía poética"
 DTSTART;TZID=America/Mexico_City:20261210T160000
 DTEND;TZID=America/Mexico_City:20261210T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:6f3753f5f6f54acda4f04289@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nJueves 3 y 10 de dicie
@@ -3877,7 +4255,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Taller de creación de cómics
 DTSTART;TZID=America/Mexico_City:20261210T160000
 DTEND;TZID=America/Mexico_City:20261210T180000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:086b339d3c1ff7bef85a6896@cdmx-social-calendar
 CATEGORIES:Cursos y Talleres
 DESCRIPTION:Cursos y Talleres\n\nAdmission: FREE\n\nTaller de creación de
@@ -3894,7 +4272,7 @@ BEGIN:VEVENT
 SUMMARY:El trauma habla a través del cuerpo
 DTSTART;TZID=America/Mexico_City:20261210T170000
 DTEND;TZID=America/Mexico_City:20261210T183000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:32daa934e6763a074204be3b@cdmx-social-calendar
 CATEGORIES:Conferencias y presentaciones
 DESCRIPTION:Conferencias y presentaciones\n\nEvent details and admission i
@@ -3911,7 +4289,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Allegro Showcase
 DTSTART;TZID=America/Mexico_City:20261210T180000
 DTEND;TZID=America/Mexico_City:20261210T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:267689df5e3622a63a936d3c@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nCentro Cultural Jos
@@ -3932,7 +4310,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Concierto de Villancicos: una fábula navideña
 DTSTART;TZID=America/Mexico_City:20261210T180000
 DTEND;TZID=America/Mexico_City:20261210T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:6cb1debddecc184289343d66@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nJueves 10 de diciem
@@ -3955,7 +4333,7 @@ SUMMARY:Misa criolla | Programa Coral Universitario | Música vocal | Coro
  s universitarios
 DTSTART;TZID=America/Mexico_City:20261210T180000
 DTEND;TZID=America/Mexico_City:20261210T193000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:51298059270bbb94d527ed0c@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -3970,7 +4348,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Motorcito\, Fabricando una Mamá
 DTSTART;TZID=America/Mexico_City:20261210T180000
 DTEND;TZID=America/Mexico_City:20261210T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2e42558e8f085455a6e20cb6@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nCentro Cultural La Pir
@@ -3993,7 +4371,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Anahuacalli Sinfónico
 DTSTART;TZID=America/Mexico_City:20261210T183000
 DTEND;TZID=America/Mexico_City:20261210T235900
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:351051675edc439cbcc75a02@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nCelebrar contigo lo
@@ -4014,7 +4392,7 @@ SUMMARY:Presentación de libro OFUNAM 90 años. Una orquesta\, muchas hist
  orias
 DTSTART;TZID=America/Mexico_City:20261210T190000
 DTEND;TZID=America/Mexico_City:20261210T200000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:1f4ded914e6327060f75db95@cdmx-social-calendar
 CATEGORIES:Música
 DESCRIPTION:Música\n\nEvent details and admission information are availab
@@ -4031,7 +4409,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Cinema Yancuic: Chicas pesadas
 DTSTART;TZID=America/Mexico_City:20261211T140000
 DTEND;TZID=America/Mexico_City:20261211T160000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:26d6ae9401ee3addae440db8@cdmx-social-calendar
 CATEGORIES:Community event
 DESCRIPTION:Community event\n\nAdmission: FREE\n\nMuseo Yancuic | Viernes 
@@ -4052,7 +4430,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Cierre de talleres de Música
 DTSTART;TZID=America/Mexico_City:20261211T170000
 DTEND;TZID=America/Mexico_City:20261211T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:8d4a4a654d9b4ec1332be6d3@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nCentro Cultural Jos
@@ -4073,7 +4451,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 La Última Frecuencia
 DTSTART;TZID=America/Mexico_City:20261211T170000
 DTEND;TZID=America/Mexico_City:20261211T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2dbfe869d306f89be1f7d1b7@cdmx-social-calendar
 CATEGORIES:Música y Conciertos
 DESCRIPTION:Música y Conciertos\n\nAdmission: FREE\n\nCentro Cultural Jos
@@ -4094,7 +4472,7 @@ BEGIN:VEVENT
 SUMMARY:🆓 Teatro: Pastorela Puerto de Belén
 DTSTART;TZID=America/Mexico_City:20261211T170000
 DTEND;TZID=America/Mexico_City:20261211T190000
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:65587d4b3bae47fcaddded4a@cdmx-social-calendar
 CATEGORIES:Artes Escénicas
 DESCRIPTION:Artes Escénicas\n\nAdmission: FREE\n\nUTOPÍA Cen Tlalli | Au
@@ -4116,7 +4494,7 @@ BEGIN:VEVENT
 SUMMARY:The Royal Ballet. El cascanueces
 DTSTART;TZID=America/Mexico_City:20270220T110000
 DTEND;TZID=America/Mexico_City:20270220T134500
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:2b94a0ce30bb78ed961d83f5@cdmx-social-calendar
 CATEGORIES:Danza
 DESCRIPTION:Danza\n\nEvent details and admission information are available
@@ -4133,7 +4511,7 @@ SUMMARY:The Royal Ballet. Las aventuras de Alicia en el país de las mara
  villas
 DTSTART;TZID=America/Mexico_City:20270522T110000
 DTEND;TZID=America/Mexico_City:20270522T141500
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:68e5aa4f8bd52cdb0c13cd89@cdmx-social-calendar
 CATEGORIES:Danza
 DESCRIPTION:Danza\n\nEvent details and admission information are available
@@ -4151,7 +4529,7 @@ BEGIN:VEVENT
 SUMMARY:The Royal Ballet. El lago de los cisnes
 DTSTART;TZID=America/Mexico_City:20270529T110000
 DTEND;TZID=America/Mexico_City:20270529T142500
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:b089162322c86d9d70031b30@cdmx-social-calendar
 CATEGORIES:Danza
 DESCRIPTION:Danza\n\nEvent details and admission information are available
@@ -4168,7 +4546,7 @@ BEGIN:VEVENT
 SUMMARY:The Royal Ballet. Romeo y Julieta
 DTSTART;TZID=America/Mexico_City:20270821T110000
 DTEND;TZID=America/Mexico_City:20270821T141800
-DTSTAMP:20261205T075945Z
+DTSTAMP:20261205T203951Z
 UID:33b16df5748cead13ee05dae@cdmx-social-calendar
 CATEGORIES:Danza
 DESCRIPTION:Danza\n\nEvent details and admission information are available
