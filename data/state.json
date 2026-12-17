@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:03:53.550457-06:00",
+  "updated_at": "2026-12-17T07:23:22.785668-06:00",
   "events": [
     {
       "source": "tianguis-cdmx",
@@ -12,6 +12,20 @@
       "url": "https://www.tianguis.net/cartelera/35315",
       "category": "Cursos y Talleres",
       "description": "El taller está dedicado a aprender técnicas básicas del dibujo y la acuarela teniendo como referencia el entorno del Parque de la Juventud, las y los participantes aprenderán a capturar las texturas, formas y colores en papel.",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
+      "source_id": "35393",
+      "title": "Clases de música para principiantes",
+      "start": "2026-12-18T10:00:00-06:00",
+      "end": "2026-12-18T12:00:00-06:00",
+      "venue": "Talleres Tonatiuh",
+      "address": "Calle 10  , Tolteca, Álvaro Obregón, C.P. 01150, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/35393",
+      "category": "Cursos y Talleres",
+      "description": "Clases de música tonal enfocada en la aplicación a instrumento (guitarra, piano, melódica y flauta dulce) a través de clases serializadas y personalizadas. El temario incluye la formación en teoría musical, así como de ejercicios y técnica para cada instrumento.",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -82,20 +96,6 @@
       "url": "https://www.tianguis.net/cartelera/38247",
       "category": "Cursos y Talleres",
       "description": "técnicas básicas de construcción manual con arcilla.",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "39968",
-      "title": "Inauguración: Es la sombra del agua",
-      "start": "2026-12-16T19:00:00-06:00",
-      "end": "2026-12-16T23:59:00-06:00",
-      "venue": "Casa Jaime Sabines",
-      "address": "Av. Revolución 1747 , San Ángel, Álvaro Obregón, C.P. 01000, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/39968",
-      "category": "Museos y Exposiciones",
-      "description": "Casa Jaime Sabines | Miércoles 26 de agosto, 2026 | 19 horas Inauguración: Es la sombra del agua. Exposición en homenaje a Jaime Sabines. **Fechas: agosto - diciembre 2026. En colaboración con el Centro Cultural San Ángel. Entrada libre | Público General. Noche de Museos CarteleraCdMx",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -367,6 +367,20 @@
     },
     {
       "source": "tianguis-cdmx",
+      "source_id": "41385",
+      "title": "Amor eterno por siempre: Juan Gabriel",
+      "start": "2026-12-17T10:00:00-06:00",
+      "end": "2026-12-17T12:00:00-06:00",
+      "venue": "Palacio Postal",
+      "address": "Calle de Tacuba 1  , Centro (Área 1), Cuauhtémoc, C.P. 06000, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/41385",
+      "category": "Museos y Exposiciones",
+      "description": "La muestra reúne artículos personales del cantautor como chaquetas, zapatos, fotografías, pinturas, cuadros, premios y antigüedades, entre otros, en una museografía íntima y cercana para conocer su historia artística, los cuales llegan por primera vez a la Ciudad de México.",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
       "source_id": "41900",
       "title": "Ludicalles",
       "start": "2026-12-17T14:00:00-06:00",
@@ -376,6 +390,20 @@
       "url": "https://www.tianguis.net/cartelera/41900",
       "category": "Infantiles",
       "description": "Kiosco Tacuba | Miguel Hidalgo Todos los jueves de octubre, noviembre y diciembre, 2026 | 14 a 17 horas Se invita a todas las niñeces, a sus cuidadoras y cuidadores a asistir cada semana a las tardes de juego en la Ludicalle. Actividades de juego libre, juegos tradicionales, juegos de piso, juegos de mesa, talleres de dibujo, pintura, teatro y picnics comunitarios.&nbsp; CarteleraCdMx CarteleraComunitaria",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
+      "source_id": "41902",
+      "title": "Ludicalles",
+      "start": "2026-12-17T12:00:00-06:00",
+      "end": "2026-12-17T14:00:00-06:00",
+      "venue": "Deportivo José María Morelos y Pavón",
+      "address": "Lago Trasimeno s/n, Pensil Nte.  , Pensil Norte, Miguel Hidalgo, C.P. 11430, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/41902",
+      "category": "Infantiles",
+      "description": "Explanada al exterior del Deportivo \"Pavón\" | Miguel Hidalgo Todos los miércoles y jueves de octubre, noviembre y diciembre, 2026 | 12 a 15 horas Se invita a todas las niñeces, a sus cuidadoras y cuidadores a asistir cada semana a las tardes de juego en la Ludicalle. Actividades de juego libre, juegos tradicionales, juegos de piso, juegos de mesa, talleres de dibujo, pintura, teatro y picnics comunitarios.&nbsp; CarteleraCdMx CarteleraComunitaria",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -479,20 +507,6 @@
     },
     {
       "source": "tianguis-cdmx",
-      "source_id": "42468",
-      "title": "Cabaret:  Ricardo III Conejo",
-      "start": "2026-12-16T20:00:00-06:00",
-      "end": "2026-12-16T23:59:00-06:00",
-      "venue": "Foro A Poco No, Teatro Cabaret",
-      "address": "C. Republica de Cuba 49 , Centro (Área 1), Cuauhtémoc, C.P. 06000, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/42468",
-      "category": "Artes Escénicas",
-      "description": "Foro A Poco No&nbsp; | 24, 25 de noviembre y 15, 16 de diciembre, 2026 |&nbsp; Martes y jueves, 20 horas Cabaret: Ricardo III Conejo Autoría: Pedro Kóminik y Jimena Montes de Oca. Dir. Pedro Kóminik. Cía. La Mostra presenta. Hace muchos, muchísimos años, en el año Conejo - cuando Méjico todavía no se llamaba así porque aún no llegaban los conquistadores - vivía un guerrero prehispánico feo, fuerte y formal, llamado Ricardo III. Su mayor sueño era convertirse en tlatoani, (el mero mero de todo el",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
       "source_id": "42568",
       "title": "Bazar Navideño",
       "start": "2026-12-18T11:00:00-06:00",
@@ -502,20 +516,6 @@
       "url": "https://www.tianguis.net/cartelera/42568",
       "category": "Festivales y Ferias",
       "description": "Te esperamos en el Bazar Navideño para disfrutar en familia y con tu mejor amigo peludo. Encontrarás: Artesanías y regalos únicos Deliciosa gastronomía de temporada Piñatas&nbsp; Venta de flor de Nochebuena ¡Posada navideña! Caminata perruna&nbsp; Fechas: 1er fin de semana: 4, 5 y 6 de diciembre 2do fin de semana: 10, 11 y 12 de diciembre 3er fin de semana: 18, 19 y 20 de diciembre Posada: 20 de Diciembre a las 18:30",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "42612",
-      "title": "Presentación de libro Contemporal",
-      "start": "2026-12-16T18:00:00-06:00",
-      "end": "2026-12-16T23:59:00-06:00",
-      "venue": "Centro Cultural Xavier Villaurrutia",
-      "address": "Av de los insurgentes centro glorieta del metro insurgentes  11-12, Roma Norte, Cuauhtémoc, C.P. 06700, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/42612",
-      "category": "Eventos literarios",
-      "description": "Miércoles 16 de diciembre, 2026 | Centro cultural Xavier Villaurrutia | 18 horas Presentación de libro Contemporal de César Sánchez Cartelera CdMx Red de FAROS y Centros Culturales &nbsp;",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -654,7 +654,7 @@
       "venue": "Zócalo de la Ciudad de México",
       "address": "Plaza de la Constitución s/n , Centro (Área 2), Cuauhtémoc, C.P. 06010, Cuidad de México, Ciudad de México, CDMX, México",
       "url": "https://www.tianguis.net/cartelera/42791",
-      "category": "Community event",
+      "category": "Festivales y Ferias",
       "description": "Luces de Invierno. Lunes 21 de diciembre, 2026 Zócalo de la Ciudad de México. - 15:25 horas. ¡HORMIGAS A BELÉN! Una pastorela muy pequeña para un problema muy grande. - 16:05 horas. Coro Stacatto&nbsp; - 17:35 horas. ¡HORMIGAS A BELÉN! Una pastorela muy pequeña para un problema muy grande - 16:35 horas. Darío Abdala &amp; Soulcigàn - 18:05 horas. \"El Cascanueces\". Escuela de Danza de la Ollin Yoliztli - 19:50 horas. Mariachi Vargas de Tecalitlán Entrada libre CarteleraCdMx",
       "price": "FREE",
       "status": "CONFIRMED"
@@ -675,6 +675,20 @@
     },
     {
       "source": "tianguis-cdmx",
+      "source_id": "42793",
+      "title": "Luces de Invierno. Miércoles 23 de diciembre, 2026",
+      "start": "2026-12-23T15:00:00-06:00",
+      "end": "2026-12-23T17:00:00-06:00",
+      "venue": "Zócalo de la Ciudad de México",
+      "address": "Plaza de la Constitución s/n , Centro (Área 2), Cuauhtémoc, C.P. 06010, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/42793",
+      "category": "Festivales y Ferias",
+      "description": "Luces de Invierno. Miércoles 23 de diciembre, 2026 Zócalo de la Ciudad de México - 15 horas. Coro. (2 funciones) - 16:30 horas. Coro. (2 funciones) - 15:30 horas. Pastorela Danza \"Todos a Belén\". Cía. Nacional de Danza Folklórica de Nieves Paniagua - 16:30 horas. Cambio de set - 17 horas. Blázquez - 17:50 horas. Cambio de set (Arrio de bandera) - 18:10 horas. Sofi Saar - 19:10 horas. Cambio de set - 19:30 horas. Bohemio Entrada libre CarteleraCdMx",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
       "source_id": "42802",
       "title": "Posadas en el Bosque. Festival de Invierno en Los Pinos",
       "start": "2026-12-18T10:00:00-06:00",
@@ -682,7 +696,7 @@
       "venue": "Complejo Cultural Los Pinos",
       "address": "Av. Parque Lira  , San Miguel Chapultepec I Sección, Miguel Hidalgo, C.P. 11850, Cuidad de México, Ciudad de México, CDMX, México",
       "url": "https://www.tianguis.net/cartelera/42802",
-      "category": "Community event",
+      "category": "Festivales y Ferias",
       "description": "Celebra las fiestas decembrinas con música en vivo, circo, pastorela, talleres, cultura alimentaria, cine, observación de estrellas, entre otras actividades",
       "price": "FREE",
       "status": "CONFIRMED"
@@ -696,7 +710,7 @@
       "venue": "Museo de Historia de Tlalpan",
       "address": "Plaza de la Constitución 10 , Tlalpan, Tlalpan, C.P. 14000, Cuidad de México, Ciudad de México, CDMX, México",
       "url": "https://www.tianguis.net/cartelera/42805",
-      "category": "Community event",
+      "category": "Festivales y Ferias",
       "description": "Descubre piezas únicas y sabores de temporada: Decoración navideña artesanal y detalles originales para llenar tu hogar de espíritu festivo. &nbsp;Textiles, cerámica, joyería y accesorios creados con técnicas tradicionales y diseño contemporáneo. Gastronomía, chocolate, café y antojos de época para disfrutar y compartir en familia. Regalos irrepetibles que celebran el talento local y el orgullo de lo hecho a mano.",
       "price": "FREE",
       "status": "CONFIRMED"
@@ -712,34 +726,6 @@
       "url": "https://www.tianguis.net/cartelera/42809",
       "category": "Festivales y Ferias",
       "description": "Un encuentro lleno de color, creatividad y riqueza cultural que reúne a 55 expositores de distintos lugares de la República, entre ellos Guerrero, Oaxaca, Aguascalientes, Chiapas y Yucatán, además de artesanas y artesanos de diversas alcaldías de la Ciudad de México.",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "42815",
-      "title": "Violencia Sónica Transfronteriza de Jerónimo Reyes-Retana",
-      "start": "2026-12-16T21:00:00-06:00",
-      "end": "2026-12-16T23:59:00-06:00",
-      "venue": "Laboratorio Arte Alameda",
-      "address": "Calle Dr Mora 7  , Centro (Área 5), Cuauhtémoc, C.P. 06050, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/42815",
-      "category": "Museos y Exposiciones",
-      "description": "Aborda la violencia sónica de los lanzamientos espaciales mediante un proyecto desarrollado con habitantes de Playa Bagdad, Tamaulipas",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "42816",
-      "title": "Chyen fé, mi cuerpo, piel de perro bajo la tormenta, un fuego azul, ardiendo entre las cenizas (...)” de Julien Creuzet",
-      "start": "2026-12-16T21:00:00-06:00",
-      "end": "2026-12-16T23:59:00-06:00",
-      "venue": "Laboratorio Arte Alameda",
-      "address": "Calle Dr Mora 7  , Centro (Área 5), Cuauhtémoc, C.P. 06050, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/42816",
-      "category": "Museos y Exposiciones",
-      "description": "Julien Creuzet vincula los imaginarios de Martinica y México mediante una videoinstalación multicanal en la nave central del museo",
       "price": "FREE",
       "status": "CONFIRMED"
     },
