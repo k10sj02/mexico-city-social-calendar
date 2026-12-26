@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:09:35.405855-06:00",
+  "updated_at": "2026-12-26T07:23:49.065428-06:00",
   "events": [
     {
       "source": "tianguis-cdmx",
@@ -66,7 +66,7 @@
       "venue": "Museo de la Ciudad de México",
       "address": "Pino Suárez 30 , Centro (Área 6), Cuauhtémoc, C.P. 06060, Cuidad de México, Ciudad de México, CDMX, México",
       "url": "https://www.tianguis.net/cartelera/37738",
-      "category": "Recorridos",
+      "category": "Community event",
       "description": "Museo de la Ciudad de México | Domingos de diciembre, 2026 | 13 horas&nbsp; Visita teatralizada La Condesa en su Palacio ¡La historia del Palacio cobra vida! Acompaña a La Condesa en su Palacio, una visita teatralizada que te invita a recorrer los salones, patios y rincones del antiguo Palacio de los Condes de Santiago de Calimaya. Descubre las historias, costumbres y secretos de quienes habitaron este emblemático recinto, en una experiencia donde el pasado y el presente se encuentran. ¡Ven a vi",
       "price": "FREE",
       "status": "CONFIRMED"
@@ -96,20 +96,6 @@
       "url": "https://www.tianguis.net/cartelera/38249",
       "category": "Cursos y Talleres",
       "description": "Taller de batería y percusión para niños, jovenes y adultos&nbsp;",
-      "price": "FREE",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "tianguis-cdmx",
-      "source_id": "39968",
-      "title": "Inauguración: Es la sombra del agua",
-      "start": "2026-12-25T19:00:00-06:00",
-      "end": "2026-12-25T23:59:00-06:00",
-      "venue": "Casa Jaime Sabines",
-      "address": "Av. Revolución 1747 , San Ángel, Álvaro Obregón, C.P. 01000, Cuidad de México, Ciudad de México, CDMX, México",
-      "url": "https://www.tianguis.net/cartelera/39968",
-      "category": "Museos y Exposiciones",
-      "description": "Casa Jaime Sabines | Miércoles 26 de agosto, 2026 | 19 horas Inauguración: Es la sombra del agua. Exposición en homenaje a Jaime Sabines. **Fechas: agosto - diciembre 2026. En colaboración con el Centro Cultural San Ángel. Entrada libre | Público General. Noche de Museos CarteleraCdMx",
       "price": "FREE",
       "status": "CONFIRMED"
     },
@@ -367,6 +353,48 @@
     },
     {
       "source": "tianguis-cdmx",
+      "source_id": "42573",
+      "title": "Teatro: Vuelo 908",
+      "start": "2027-01-01T17:00:00-06:00",
+      "end": "2027-01-01T19:00:00-06:00",
+      "venue": "UTOPÍA Cen Tlalli Ocotepec",
+      "address": "Av. Ojo de Agua 145 , El Ermitaño, La Magdalena Contreras, C.P. 10660, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/42573",
+      "category": "Artes Escénicas",
+      "description": "UTOPÍA Cen Tlalli | Avión Martes 1 de diciembre, 2026 | 17 horas Un vuelo de Ciudad de México a Florida. Ven, forma parte de este viaje, déjate sorprender. Todos abordaron pensando que llegarían. Nadie imaginó que el tiempo ya no estaba de su lado. ¿Lograrán llegar a su destino? Sé parte del vuelo y descúbrelo. CarteleraCdMx CarteleraComunitaria",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
+      "source_id": "42775",
+      "title": "Luces de Invierno 2026",
+      "start": "2026-12-26T15:00:00-06:00",
+      "end": "2026-12-26T17:00:00-06:00",
+      "venue": "Zócalo de la Ciudad de México",
+      "address": "Plaza de la Constitución s/n , Centro (Área 2), Cuauhtémoc, C.P. 06010, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/42775",
+      "category": "Festivales y Ferias",
+      "description": "Del domingo 13 de diciembre de 2026 al domingo 3 de enero de 2027 el Zócalo se llenará de música, danza y ambiente festivo con Luces de Invierno , una celebración para disfrutar en compañía, con entrada libre. Durante estas semanas, la plaza de la Constitución reunirá propuestas para todos los gustos: desde rock, pop, cumbia y jazz hasta mariachi, folclor y teatro. En el escenario principal destacarán artistas y agrupaciones como La Castañeda , Majo Aguilar , Mariachi Vargas de Tecalitlán , Ray",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
+      "source_id": "42784",
+      "title": "Luces de Invierno. Viernes 1 de enero, 2027",
+      "start": "2027-01-01T17:00:00-06:00",
+      "end": "2027-01-01T19:00:00-06:00",
+      "venue": "Zócalo de la Ciudad de México",
+      "address": "Plaza de la Constitución s/n , Centro (Área 2), Cuauhtémoc, C.P. 06010, Cuidad de México, Ciudad de México, CDMX, México",
+      "url": "https://www.tianguis.net/cartelera/42784",
+      "category": "Festivales y Ferias",
+      "description": "Luces de Invierno. Viernes 1 de enero, 2027 Zócalo de la Ciudad de México 17:00 horas. CATNIP! 17:50 horas. Cambio de set (Arrio de bandera) 18:10 horas. Big Band Femenil SUTM 19:10 horas. Cambio de set 19:30 horas. Orquesta Nacional de Jazz de México Entrada libre CarteleraCdMx",
+      "price": "FREE",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "tianguis-cdmx",
       "source_id": "42790",
       "title": "Luces de Invierno. Miércoles 30 de diciembre, 2027",
       "start": "2026-12-30T17:00:00-06:00",
@@ -402,7 +430,7 @@
       "venue": "Zócalo de la Ciudad de México",
       "address": "Plaza de la Constitución s/n , Centro (Área 2), Cuauhtémoc, C.P. 06010, Cuidad de México, Ciudad de México, CDMX, México",
       "url": "https://www.tianguis.net/cartelera/42798",
-      "category": "Community event",
+      "category": "Festivales y Ferias",
       "description": "Luces de Invierno. Lunes 28 de diciembre, 2026 -17:00 Los perros mugrosos -17:50&nbsp; Cambio de set (Arrio de bandera) -18:10 Japónica -19:10 Cambio de set -19:30 Malcriadad CarteleraCdMx",
       "price": "FREE",
       "status": "CONFIRMED"
@@ -955,6 +983,20 @@
     },
     {
       "source": "cdmx365",
+      "source_id": "only-allstarz-btch-2026-11-21",
+      "title": "Only Allstarz B!tch",
+      "start": "2026-12-26T14:00:00-06:00",
+      "end": "2026-12-26T16:00:00-06:00",
+      "venue": "Instituto Mexicano de la Juventud",
+      "address": "San Rafael, Ciudad de México, CDMX, México",
+      "url": "https://www.cdmx365.com/es/evento/only-allstarz-btch-2026-11-21",
+      "category": "Música en Vivo",
+      "description": "Only Allstarz B!tch reúne a varios artistas del under en su primera edición en el Instituto Mexicano de la Juventud. El cartel presenta lo mejor de la escena in...",
+      "price": "",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "cdmx365",
       "source_id": "mousse-t-en-foro-niebla-2026-12-26",
       "title": "Mousse T en Foro Niebla",
       "start": "2026-12-26T22:00:00-06:00",
@@ -969,15 +1011,15 @@
     },
     {
       "source": "cdmx365",
-      "source_id": "only-allstarz-btch-2026-11-21",
-      "title": "Only Allstarz B!tch",
-      "start": "2026-12-26T14:00:00-06:00",
-      "end": "2026-12-26T16:00:00-06:00",
-      "venue": "Instituto Mexicano de la Juventud",
-      "address": "San Rafael, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/only-allstarz-btch-2026-11-21",
-      "category": "Música en Vivo",
-      "description": "Only Allstarz B!tch reúne a varios artistas del under en su primera edición en el Instituto Mexicano de la Juventud. El cartel presenta lo mejor de la escena in...",
+      "source_id": "feria-de-la-muneca-lele-2026-12-20",
+      "title": "Feria de la Muñeca Lele",
+      "start": "2026-12-26T09:00:00-06:00",
+      "end": "2026-12-26T11:00:00-06:00",
+      "venue": "Monumento a la Revolución",
+      "address": "Tabacalera, Ciudad de México, CDMX, México",
+      "url": "https://www.cdmx365.com/es/evento/feria-de-la-muneca-lele-2026-12-20",
+      "category": "Mercados y Bazares",
+      "description": "Feria al aire libre en el Monumento a la Revolución donde artesanas y artesanos otomís venden muñecas Lele, una artesanía tradicional de Querétaro considerada p...",
       "price": "",
       "status": "CONFIRMED"
     },
@@ -997,20 +1039,6 @@
     },
     {
       "source": "cdmx365",
-      "source_id": "feria-de-la-muneca-lele-2026-12-20",
-      "title": "Feria de la Muñeca Lele",
-      "start": "2026-12-26T09:00:00-06:00",
-      "end": "2026-12-26T11:00:00-06:00",
-      "venue": "Monumento a la Revolución",
-      "address": "Tabacalera, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/feria-de-la-muneca-lele-2026-12-20",
-      "category": "Mercados y Bazares",
-      "description": "Feria al aire libre en el Monumento a la Revolución donde artesanas y artesanos otomís venden muñecas Lele, una artesanía tradicional de Querétaro considerada p...",
-      "price": "",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "cdmx365",
       "source_id": "mimi-diciembre-2026-12-26",
       "title": "MiMi - diciembre",
       "start": "2026-12-26T21:00:00-06:00",
@@ -1020,6 +1048,20 @@
       "url": "https://www.cdmx365.com/es/evento/mimi-diciembre-2026-12-26",
       "category": "Antros y DJs",
       "description": "MiMi Discoteque cierra el año con una noche en la que Thomass Jackson y Kosuke se encargan de la cabina. Buena opción para quienes buscan una fiesta electrónica...",
+      "price": "",
+      "status": "CONFIRMED"
+    },
+    {
+      "source": "cdmx365",
+      "source_id": "platanito-un-toston-de-risas-2026-12-05",
+      "title": "Platanito Un Tostón de Risas",
+      "start": "2026-12-26T21:00:00-06:00",
+      "end": "2026-12-26T23:00:00-06:00",
+      "venue": "Foro Red Access",
+      "address": "Coyoacán, Ciudad de México, CDMX, México",
+      "url": "https://www.cdmx365.com/es/evento/platanito-un-toston-de-risas-2026-12-05",
+      "category": "Comedia",
+      "description": "Platanito llega al Foro Red Access con 50 años de trayectoria en la comedia y su humor de personajes que todos conocen. Ha trabajado con televisoras grandes de...",
       "price": "",
       "status": "CONFIRMED"
     },
@@ -1049,20 +1091,6 @@
       "category": "Fiestas",
       "description": "BRESH es una fiesta de pop latino que nació en Argentina y se ha ganado seguidores en toda América Latina con sus noches de reggaeton, pop y hits urbanos para c...",
       "price": "$440",
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "cdmx365",
-      "source_id": "platanito-un-toston-de-risas-2026-12-05",
-      "title": "Platanito Un Tostón de Risas",
-      "start": "2026-12-26T21:00:00-06:00",
-      "end": "2026-12-26T23:00:00-06:00",
-      "venue": "Foro Red Access",
-      "address": "Coyoacán, Ciudad de México, CDMX, México",
-      "url": "https://www.cdmx365.com/es/evento/platanito-un-toston-de-risas-2026-12-05",
-      "category": "Comedia",
-      "description": "Platanito llega al Foro Red Access con 50 años de trayectoria en la comedia y su humor de personajes que todos conocen. Ha trabajado con televisoras grandes de...",
-      "price": "",
       "status": "CONFIRMED"
     },
     {
