@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T23:57:20.711531-06:00",
-  "event_count": 136,
+  "updated_at": "2026-12-27T07:34:27.506271-06:00",
+  "event_count": 133,
   "cancelled_count": 0,
   "source_counts": {
     "Tianguis / Cartelera CDMX": 49,
-    "Cultura UNAM": 39,
-    "CDMX365": 91
+    "Cultura UNAM": 40,
+    "CDMX365": 80
   }
 }
